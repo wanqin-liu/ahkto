@@ -12,7 +12,6 @@ The 35 case-specific CQs are organised into six dimensions: AD (8), SC (6), ST (
 
 ## Source and reproducibility
 
-- [Original CQ workbook](AHKTO_Competency_Questions.xlsx): preserved as supplied. The Markdown and CSV design tables incorporate the subsequently reported CQ7 domain correction, which is not yet reflected in the original workbook.
 - [SPARQL queries and results](../AHKTO_SPARQL/README.md): companion directory, expected at the repository root.
 - [Query execution summary](../AHKTO_SPARQL/validation_summary.csv): observed execution results, not independently established ground truth.
 
