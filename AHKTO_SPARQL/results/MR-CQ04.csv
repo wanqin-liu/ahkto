@@ -1,0 +1,12 @@
+resource,resourceType,label,file
+https://w3id.org/ahkto/data/sanbarnaba/resource/1b5d075399c694910f37d3c1661144f086f20a85fba569b6a954ef17ecb55ac6,https://w3id.org/ahkto/PointCloud,WF-SER-AR.rcp,resources/westfacade/serliana/arch/WF-SER-AR.rcp
+https://w3id.org/ahkto/data/sanbarnaba/resource/2d95b8559f757c7cd15e142edcf157a4fb36b34616e84dc4154965e76ea1c866,https://w3id.org/ahkto/PointCloud,WF-SER-PI-02.rcp,resources/westfacade/serliana/pilaster/WF-SER-PI-02.rcp
+https://w3id.org/ahkto/data/sanbarnaba/resource/52ca349176712bf2fb85f875bff9466c95ec0013298c4906fbc843f29751439d,https://w3id.org/ahkto/BIMModel,WF-SER.rvt,resources/westfacade/serliana/WF-SER.rvt
+https://w3id.org/ahkto/data/sanbarnaba/resource/53a9610bbaf095de6f4edf6ff6ac65d7df33e7f7cc42e35a69843eeea2436e54,https://w3id.org/ahkto/PointCloud,WF-SER-CO-02.rcp,resources/westfacade/serliana/column/WF-SER-CO-02.rcp
+https://w3id.org/ahkto/data/sanbarnaba/resource/8a0d47ad051d3e677ec36e0e173ec7594396921bc24d17086dcc02ace92c6f35,https://w3id.org/ahkto/PointCloud,WF-SER-PI-01.rcp,resources/westfacade/serliana/pilaster/WF-SER-PI-01.rcp
+https://w3id.org/ahkto/data/sanbarnaba/resource/c06c99b5947804b659c19f0b51c9d54226e9bec7b07d859bf72d3d34cc318515,https://w3id.org/ahkto/PointCloud,WF-SER-CO-03.rcp,resources/westfacade/serliana/column/WF-SER-CO-03.rcp
+https://w3id.org/ahkto/data/sanbarnaba/resource/c6be000fc175897603375236272bb74aecf65be0ddece2f6e94ae2b46085141e,https://w3id.org/ahkto/Photograph,photos,resources/westfacade/serliana/photos/
+https://w3id.org/ahkto/data/sanbarnaba/resource/c84746bc246795c3e19cb4b65f7dbce9eee9d48143a0de5b9afa93d9cb7e257a,https://w3id.org/ahkto/GeometricModel,WF-SER.3dm,resources/westfacade/serliana/WF-SER.3dm
+https://w3id.org/ahkto/data/sanbarnaba/resource/cbccfdef24107b2b588db0ee32bd9fe1abdc6a0afc51bef3f8a50c0f7fa45310,https://w3id.org/ahkto/PointCloud,WF-SER-CO-04.rcp,resources/westfacade/serliana/column/WF-SER-CO-04.rcp
+https://w3id.org/ahkto/data/sanbarnaba/resource/e392459f909b06feaed753f8f51d48add12d6bb66cb935608d9831ae10816194,https://w3id.org/ahkto/PointCloud,WF-SER-CO-01.rcp,resources/westfacade/serliana/column/WF-SER-CO-01.rcp
+https://w3id.org/ahkto/data/sanbarnaba/resource/e864bc4f20894fe57e197228461efb1a00da4a0a1d3fdbf5ffd76d74f27b5d07,https://w3id.org/ahkto/PointCloud,WF-SER.rcp,resources/westfacade/serliana/WF-SER.rcp

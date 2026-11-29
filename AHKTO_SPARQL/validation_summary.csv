@@ -1,0 +1,38 @@
+CQ,Question,Evaluated capability,Execution status,Observed rows,Query file,Notes
+AD-CQ01,Which architectural elements constitute San Barnaba?,Building-level decomposition,Executed – nonempty,7,AD/AD-CQ01.rq,ArchitecturalElement subclasses explicitly selected from the supplied OWL; excludes sculptures. Direct assertions only.
+AD-CQ02,Which architectural elements directly constitute the west façade?,Direct component retrieval,Executed – nonempty,19,AD/AD-CQ02.rq,ArchitecturalElement subclasses explicitly selected from the supplied OWL; excludes sculptures. Direct assertions only.
+AD-CQ03,Which architectural elements constitute the Serliana (WF-SER)?,Sub-component retrieval,Executed – nonempty,9,AD/AD-CQ03.rq,ArchitecturalElement subclasses explicitly selected from the supplied OWL; excludes sculptures. Direct assertions only.
+AD-CQ04,Which architectural elements constitute the entablature WF-ENT-01?,Fine-grained architectural decomposition,Executed – nonempty,3,AD/AD-CQ04.rq,ArchitecturalElement subclasses explicitly selected from the supplied OWL; excludes sculptures. Direct assertions only.
+AD-CQ05,What are all the architectural elements and sub-elements of the west façade?,Multi-granular hierarchical retrieval,Executed – nonempty,32,AD/AD-CQ05.rq,"ArchitecturalElement subclasses explicitly selected from the supplied OWL; excludes sculptures. Recursive path, one or more edges."
+AD-CQ06,Which sculptural objects form part of the west façade?,Sculptural object retrieval,Executed – nonempty,4,AD/AD-CQ06.rq,Direct parts only.
+AD-CQ07,Which architectural elements contain sculptural objects as their parts?,Inverse part–whole retrieval,Executed – nonempty,5,AD/AD-CQ07.rq,
+AD-CQ08,Which architectural decorative features are present on the pediment?,Decorative feature retrieval,Executed – nonempty,1,AD/AD-CQ08.rq,
+SC-CQ01,Which architectural stratigraphic units constitute the pilaster WF-PI-03?,Stratigraphic decomposition,Executed – nonempty,1,SC/SC-CQ01.rq,
+SC-CQ02,Which constructional layers constitute the floor of San Barnaba?,Constructional layer retrieval,Executed – nonempty,3,SC/SC-CQ02.rq,
+SC-CQ03,Which discrete building units constitute the roof of San Barnaba?,Discrete-unit retrieval,Executed – nonempty,6,SC/SC-CQ03.rq,
+SC-CQ04,Which construction technique is associated with the architectural stratigraphic unit WF-PI-03-ASU-01?,Construction technique retrieval,Executed – nonempty,1,SC/SC-CQ04.rq,
+SC-CQ05,Which architectural stratigraphic units are associated with the marble cladding technique?,Technique-based stratigraphic retrieval,Executed – nonempty,4,SC/SC-CQ05.rq,
+SC-CQ06,Which architectural elements contain architectural stratigraphic units associated with the marble cladding technique?,Combined stratigraphic and constructional retrieval,Executed – nonempty,4,SC/SC-CQ06.rq,
+ST-CQ01,Which architectural spaces are associated with San Barnaba?,Building–space association retrieval,Executed – nonempty,4,ST/ST-CQ01.rq,
+ST-CQ02,Which architectural spaces are adjacent to the presbytery?,Spatial adjacency retrieval,Executed – nonempty,2,ST/ST-CQ02.rq,Both directions queried explicitly; no reasoner needed.
+ST-CQ03,Which architectural elements bound the nave?,Space-to-component retrieval,Executed – nonempty,1,ST/ST-CQ03.rq,
+ST-CQ04,Which architectural space is bounded by the vault RPV?,Component-to-space retrieval,Executed – nonempty,1,ST/ST-CQ04.rq,
+ST-CQ05,What types of vaults bound the architectural spaces of San Barnaba?,Combined topological and typological retrieval,Executed – nonempty,3,ST/ST-CQ05.rq,Vault only; dome excluded.
+MR-CQ01,What photographs depict the west façade?,Single-modality retrieval,Executed – nonempty,1,MR/MR-CQ01.rq,
+MR-CQ02,What digital resources are associated with San Barnaba?,Multimodal resource retrieval,Executed – nonempty,3,MR/MR-CQ02.rq,"Direct building resources, not resources of all descendants."
+MR-CQ03,Which architectural components have an associated HBIM model?,Resource-based component retrieval,Executed – nonempty,1,MR/MR-CQ03.rq,
+MR-CQ04,Which digital resources are associated with WF-SER and its sub-components?,Multi-granular topology-based retrieval,Executed – nonempty,11,MR/MR-CQ04.rq,Zero-or-more part edges includes the Serliana itself; distinct resources.
+MR-CQ05,Which photographs document the architectural stratigraphic units of the lower-order pilasters of the west façade?,Stratigraphic unit-based resource retrieval,Executed – nonempty,4,MR/MR-CQ05.rq,Ionic order identifies the lower-order pilasters in this dataset; not a universal rule.
+MR-CQ06,Which textual resources document the constructional layers of the floor?,Constructional layer-based resource retrieval,Executed – nonempty,1,MR/MR-CQ06.rq,
+MR-CQ07,Which digital resources are associated with the discrete building units of the roof?,Discrete unit-based resource retrieval,Executed – nonempty,1,MR/MR-CQ07.rq,
+MR-CQ08,What digital resources are associated with architectural components made of a specific material?,Attribute-based retrieval,Deferred,,,Not implemented in current KG
+MR-CQ09,What historical documents and photographs are associated with architectural components that have undergone restoration?,History-based retrieval,Deferred,,,Not implemented in current KG
+TC-CQ01,What classical order is assigned to the pilaster WF-PI-01?,Component-based typological retrieval,Executed – nonempty,1,TC/TC-CQ01.rq,
+TC-CQ02,Which architectural components are assigned to the Corinthian order?,Type-based component retrieval,Executed – nonempty,12,TC/TC-CQ02.rq,
+TC-CQ03,Which pilasters of the west façade are assigned to the Ionic order?,Composition- and type-based retrieval,Executed – nonempty,4,TC/TC-CQ03.rq,Direct façade pilasters only; excludes Serliana sub-components.
+TC-CQ04,Which classical orders are represented in the west façade and its sub-components?,Multi-granular typological retrieval,Executed – nonempty,2,TC/TC-CQ04.rq,
+TC-CQ05,"Which vaults are present in the knowledge graph, and what vault types are assigned to them?",Vault typology retrieval,Executed – nonempty,3,TC/TC-CQ05.rq,
+TC-CQ06,What dome type is assigned to the dome SD?,Dome typology retrieval,Executed – nonempty,1,TC/TC-CQ06.rq,
+CI-CQ01,What identifier is assigned to the Serliana?,Component identifier retrieval,Executed – nonempty,1,CI/CI-CQ01.rq,
+CI-CQ02,Which architectural component is identified by WF-SER-CO-01?,Identifier-based component retrieval,Executed – nonempty,1,CI/CI-CQ02.rq,
+CI-CQ03,What are the identifiers of the architectural elements constituting WF-SER?,Composition-based identifier retrieval,Executed – nonempty,9,CI/CI-CQ03.rq,

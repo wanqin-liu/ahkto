@@ -1,0 +1,16 @@
+# SC-CQ06 — Which architectural elements contain architectural stratigraphic units associated with the marble cladding technique?
+# Combined stratigraphic and constructional retrieval
+PREFIX ahkto: <https://w3id.org/ahkto/>
+PREFIX sb: <https://w3id.org/ahkto/data/sanbarnaba/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT DISTINCT ?element ?label
+WHERE {
+    ?element ahkto:hasArchitecturalStratigraphicUnit/ahkto:hasConstructionTechnique <https://w3id.org/ahkto/data/sanbarnaba/type/ConstructionTechnique/marble-cladding-11dbe4edc6> .
+    VALUES ?elementClass { ahkto:Acroteria ahkto:Aedicules ahkto:Arch ahkto:ArchitecturalElement ahkto:Architrave ahkto:Column ahkto:Cornice ahkto:Dome ahkto:EngagedColumn ahkto:Entablature ahkto:Facade ahkto:Frieze ahkto:Pediment ahkto:Pilaster ahkto:Roof ahkto:Serliana ahkto:Vault }
+        ?element a ?elementClass .
+    ?element rdfs:label ?label .
+}
+ORDER BY ?element ?label

@@ -1,0 +1,15 @@
+# SC-CQ05 — Which architectural stratigraphic units are associated with the marble cladding technique?
+# Technique-based stratigraphic retrieval
+PREFIX ahkto: <https://w3id.org/ahkto/>
+PREFIX sb: <https://w3id.org/ahkto/data/sanbarnaba/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT DISTINCT ?unit ?label
+WHERE {
+    ?unit a ahkto:ArchitecturalStratigraphicUnit ;
+        ahkto:hasConstructionTechnique <https://w3id.org/ahkto/data/sanbarnaba/type/ConstructionTechnique/marble-cladding-11dbe4edc6> ;
+        rdfs:label ?label .
+}
+ORDER BY ?unit ?label

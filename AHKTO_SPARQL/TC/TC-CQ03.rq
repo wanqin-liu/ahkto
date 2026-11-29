@@ -1,0 +1,15 @@
+# TC-CQ03 — Which pilasters of the west façade are assigned to the Ionic order?
+# Composition- and type-based retrieval
+# Direct façade pilasters only; excludes Serliana sub-components.
+PREFIX ahkto: <https://w3id.org/ahkto/>
+PREFIX sb: <https://w3id.org/ahkto/data/sanbarnaba/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT DISTINCT ?element ?label
+WHERE {
+    sb:WF ahkto:hasPart ?element .
+    ?element a ahkto:Pilaster ; ahkto:hasClassicalOrder ahkto:IonicOrder ; rdfs:label ?label .
+}
+ORDER BY ?element ?label

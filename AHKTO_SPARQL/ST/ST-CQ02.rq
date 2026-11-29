@@ -1,0 +1,15 @@
+# ST-CQ02 — Which architectural spaces are adjacent to the presbytery?
+# Spatial adjacency retrieval
+# Both directions queried explicitly; no reasoner needed.
+PREFIX ahkto: <https://w3id.org/ahkto/>
+PREFIX sb: <https://w3id.org/ahkto/data/sanbarnaba/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT DISTINCT ?space ?label
+WHERE {
+    sb:PRE (ahkto:adjacentTo|^ahkto:adjacentTo) ?space .
+    ?space rdfs:label ?label .
+}
+ORDER BY ?space ?label

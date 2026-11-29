@@ -1,0 +1,4 @@
+resource,resourceType,label,file
+https://w3id.org/ahkto/data/sanbarnaba/resource/2c28d700d2cc70856de263f9dd263394e2402129549614968f7eeb8eab6f7b70,https://w3id.org/ahkto/Photograph,photos,resources/sanbarnaba/photos/
+https://w3id.org/ahkto/data/sanbarnaba/resource/aa570dc9577bc550ab089ed7c7c4e1bf8b6dc6e08600e6917bb2591183ddaa8a,https://w3id.org/ahkto/Text,history.pdf,resources/sanbarnaba/documents/history.pdf
+https://w3id.org/ahkto/data/sanbarnaba/resource/bda119e712523843d371d7486ae7021c3420e763048ec0f010393c2e220a5758,https://w3id.org/ahkto/PointCloud,site.rcp,resources/sanbarnaba/pointclouds/site.rcp

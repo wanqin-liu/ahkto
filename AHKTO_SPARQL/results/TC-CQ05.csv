@@ -1,0 +1,4 @@
+vault,vaultType,typeLabel
+https://w3id.org/ahkto/data/sanbarnaba/BV,https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/barrel-vault-849aa745e0,Barrel Vault
+https://w3id.org/ahkto/data/sanbarnaba/QRV,https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/quadripartite-rib-vault-aa4727dffa,Quadripartite Rib Vault
+https://w3id.org/ahkto/data/sanbarnaba/RPV,https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/rectangular-pavilion-vault-4216f8b6ec,Rectangular Pavilion Vault

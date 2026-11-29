@@ -1,0 +1,15 @@
+# AD-CQ06 — Which sculptural objects form part of the west façade?
+# Sculptural object retrieval
+# Direct parts only.
+PREFIX ahkto: <https://w3id.org/ahkto/>
+PREFIX sb: <https://w3id.org/ahkto/data/sanbarnaba/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT DISTINCT ?sculpture ?label
+WHERE {
+    sb:WF ahkto:hasPart ?sculpture .
+    ?sculpture a ahkto:SculptureObject ; rdfs:label ?label .
+}
+ORDER BY ?sculpture ?label
