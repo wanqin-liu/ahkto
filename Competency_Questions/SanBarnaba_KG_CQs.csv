@@ -1,0 +1,36 @@
+﻿CQ,Category,Competency question,Evaluated capability,SPARQL query
+AD-CQ01,Architectural Decomposition,Which architectural elements constitute San Barnaba?,Building-level decomposition,../AHKTO_SPARQL/AD/AD-CQ01.rq
+AD-CQ02,Architectural Decomposition,Which architectural elements directly constitute the west façade?,Direct component retrieval,../AHKTO_SPARQL/AD/AD-CQ02.rq
+AD-CQ03,Architectural Decomposition,Which architectural elements constitute the Serliana (WF-SER)?,Sub-component retrieval,../AHKTO_SPARQL/AD/AD-CQ03.rq
+AD-CQ04,Architectural Decomposition,Which architectural elements constitute the entablature WF-ENT-01?,Fine-grained architectural decomposition,../AHKTO_SPARQL/AD/AD-CQ04.rq
+AD-CQ05,Architectural Decomposition,What are all the architectural elements and sub-elements of the west façade?,Multi-granular hierarchical retrieval,../AHKTO_SPARQL/AD/AD-CQ05.rq
+AD-CQ06,Architectural Decomposition,Which sculptural objects form part of the west façade?,Sculptural object retrieval,../AHKTO_SPARQL/AD/AD-CQ06.rq
+AD-CQ07,Architectural Decomposition,Which architectural elements contain sculptural objects as their parts?,Inverse part–whole retrieval,../AHKTO_SPARQL/AD/AD-CQ07.rq
+AD-CQ08,Architectural Decomposition,Which architectural decorative features are present on the pediment?,Decorative feature retrieval,../AHKTO_SPARQL/AD/AD-CQ08.rq
+SC-CQ01,Stratigraphic and Constructional Representation,Which architectural stratigraphic units constitute the pilaster WF-PI-03?,Stratigraphic decomposition,../AHKTO_SPARQL/SC/SC-CQ01.rq
+SC-CQ02,Stratigraphic and Constructional Representation,Which constructional layers constitute the floor of San Barnaba?,Constructional layer retrieval,../AHKTO_SPARQL/SC/SC-CQ02.rq
+SC-CQ03,Stratigraphic and Constructional Representation,Which discrete building units constitute the roof of San Barnaba?,Discrete-unit retrieval,../AHKTO_SPARQL/SC/SC-CQ03.rq
+SC-CQ04,Stratigraphic and Constructional Representation,Which construction technique is associated with the architectural stratigraphic unit WF-PI-03-ASU-01?,Construction technique retrieval,../AHKTO_SPARQL/SC/SC-CQ04.rq
+SC-CQ05,Stratigraphic and Constructional Representation,Which architectural stratigraphic units are associated with the marble cladding technique?,Technique-based stratigraphic retrieval,../AHKTO_SPARQL/SC/SC-CQ05.rq
+SC-CQ06,Stratigraphic and Constructional Representation,Which architectural elements contain architectural stratigraphic units associated with the marble cladding technique?,Combined stratigraphic and constructional retrieval,../AHKTO_SPARQL/SC/SC-CQ06.rq
+ST-CQ01,Spatial Topology,Which architectural spaces are associated with San Barnaba?,Building–space association retrieval,../AHKTO_SPARQL/ST/ST-CQ01.rq
+ST-CQ02,Spatial Topology,Which architectural spaces are adjacent to the presbytery?,Spatial adjacency retrieval,../AHKTO_SPARQL/ST/ST-CQ02.rq
+ST-CQ03,Spatial Topology,Which architectural elements bound the nave?,Space-to-component retrieval,../AHKTO_SPARQL/ST/ST-CQ03.rq
+ST-CQ04,Spatial Topology,Which architectural space is bounded by the vault RPV?,Component-to-space retrieval,../AHKTO_SPARQL/ST/ST-CQ04.rq
+ST-CQ05,Spatial Topology,What types of vaults bound the architectural spaces of San Barnaba?,Combined topological and typological retrieval,../AHKTO_SPARQL/ST/ST-CQ05.rq
+MR-CQ01,Multimodal Resource Retrieval,What photographs depict the west façade?,Single-modality retrieval,../AHKTO_SPARQL/MR/MR-CQ01.rq
+MR-CQ02,Multimodal Resource Retrieval,What digital resources are associated with San Barnaba?,Multimodal resource retrieval,../AHKTO_SPARQL/MR/MR-CQ02.rq
+MR-CQ03,Multimodal Resource Retrieval,Which architectural components have an associated HBIM model?,Resource-based component retrieval,../AHKTO_SPARQL/MR/MR-CQ03.rq
+MR-CQ04,Multimodal Resource Retrieval,Which digital resources are associated with WF-SER and its sub-components?,Multi-granular topology-based retrieval,../AHKTO_SPARQL/MR/MR-CQ04.rq
+MR-CQ05,Multimodal Resource Retrieval,Which photographs document the architectural stratigraphic units of the lower-order pilasters of the west façade?,Stratigraphic unit-based resource retrieval,../AHKTO_SPARQL/MR/MR-CQ05.rq
+MR-CQ06,Multimodal Resource Retrieval,Which textual resources document the constructional layers of the floor?,Constructional layer-based resource retrieval,../AHKTO_SPARQL/MR/MR-CQ06.rq
+MR-CQ07,Multimodal Resource Retrieval,Which digital resources are associated with the discrete building units of the roof?,Discrete unit-based resource retrieval,../AHKTO_SPARQL/MR/MR-CQ07.rq
+TC-CQ01,Typological Classification,What classical order is assigned to the pilaster WF-PI-01?,Component-based typological retrieval,../AHKTO_SPARQL/TC/TC-CQ01.rq
+TC-CQ02,Typological Classification,Which architectural components are assigned to the Corinthian order?,Type-based component retrieval,../AHKTO_SPARQL/TC/TC-CQ02.rq
+TC-CQ03,Typological Classification,Which pilasters of the west façade are assigned to the Ionic order?,Composition- and type-based retrieval,../AHKTO_SPARQL/TC/TC-CQ03.rq
+TC-CQ04,Typological Classification,Which classical orders are represented in the west façade and its sub-components?,Multi-granular typological retrieval,../AHKTO_SPARQL/TC/TC-CQ04.rq
+TC-CQ05,Typological Classification,"Which vaults are present in the knowledge graph, and what vault types are assigned to them?",Vault typology retrieval,../AHKTO_SPARQL/TC/TC-CQ05.rq
+TC-CQ06,Typological Classification,What dome type is assigned to the dome SD?,Dome typology retrieval,../AHKTO_SPARQL/TC/TC-CQ06.rq
+CI-CQ01,Component Identification,What identifier is assigned to the Serliana?,Component identifier retrieval,../AHKTO_SPARQL/CI/CI-CQ01.rq
+CI-CQ02,Component Identification,Which architectural component is identified by WF-SER-CO-01?,Identifier-based component retrieval,../AHKTO_SPARQL/CI/CI-CQ02.rq
+CI-CQ03,Component Identification,What are the identifiers of the architectural elements constituting WF-SER?,Composition-based identifier retrieval,../AHKTO_SPARQL/CI/CI-CQ03.rq
