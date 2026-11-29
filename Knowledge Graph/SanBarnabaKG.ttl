@@ -1,0 +1,885 @@
+@prefix ahkto: <https://w3id.org/ahkto/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sb: <https://w3id.org/ahkto/data/sanbarnaba/> .
+
+sb:San%20Barnaba a owl:NamedIndividual,
+        ahkto:Building ;
+    rdfs:label "San Barnaba" ;
+    ahkto:hasArchitecturalSpace sb:APS,
+        sb:CHO,
+        sb:NAV,
+        sb:PRE ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/San%20Barnaba> ;
+    ahkto:hasElement sb:BV,
+        sb:Floor,
+        sb:QRV,
+        sb:RF,
+        sb:RPV,
+        sb:SD,
+        sb:WF ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/sanbarnaba/documents/history.pdf>,
+        <https://w3id.org/ahkto/data/sanbarnaba/resources/sanbarnaba/photos/>,
+        <https://w3id.org/ahkto/data/sanbarnaba/resources/sanbarnaba/pointclouds/site.rcp> .
+
+sb:BV a owl:NamedIndividual,
+        ahkto:Vault ;
+    rdfs:label "BV" ;
+    ahkto:bounds sb:NAV ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/BV> ;
+    ahkto:hasVaultType <https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/BarrelVault> .
+
+sb:Floor a owl:NamedIndividual,
+        ahkto:ArchitecturalElement ;
+    rdfs:label "Floor" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor> ;
+    ahkto:hasConstructionalLayer sb:Floor_CobbleSubBase,
+        sb:Floor_GravelLayer,
+        sb:Floor_TerracottaPavingLayer .
+
+sb:Floor_CobbleSubBase a owl:NamedIndividual,
+        ahkto:ConstructionalLayer ;
+    rdfs:label "Floor_CobbleSubBase" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor_CobbleSubBase> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/floor/constructionlayers.pdf> .
+
+sb:Floor_GravelLayer a owl:NamedIndividual,
+        ahkto:ConstructionalLayer ;
+    rdfs:label "Floor_GravelLayer" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor_GravelLayer> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/floor/constructionlayers.pdf> .
+
+sb:Floor_TerracottaPavingLayer a owl:NamedIndividual,
+        ahkto:ConstructionalLayer ;
+    rdfs:label "Floor_TerracottaPavingLayer" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor_TerracottaPavingLayer> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/floor/constructionlayers.pdf> .
+
+sb:QRV a owl:NamedIndividual,
+        ahkto:Vault ;
+    rdfs:label "QRV" ;
+    ahkto:bounds sb:CHO ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/QRV> ;
+    ahkto:hasVaultType <https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/QuadripartiteRibVault> .
+
+sb:RF a owl:NamedIndividual,
+        ahkto:Roof ;
+    rdfs:label "RF" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RF> ;
+    ahkto:hasDiscreteBuildingUnit sb:RT-01,
+        sb:RT-02,
+        sb:RT-03,
+        sb:RT-04,
+        sb:RT-05,
+        sb:RT-06 .
+
+sb:RPV a owl:NamedIndividual,
+        ahkto:Vault ;
+    rdfs:label "RPV" ;
+    ahkto:bounds sb:PRE ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RPV> ;
+    ahkto:hasVaultType <https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/RectangularPavilionVault> .
+
+sb:RT-01 a owl:NamedIndividual,
+        ahkto:RoofingTile ;
+    rdfs:label "RT-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-01> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/roof/roofingtile.pdf> .
+
+sb:RT-02 a owl:NamedIndividual,
+        ahkto:RoofingTile ;
+    rdfs:label "RT-02" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-02> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/roof/roofingtile.pdf> .
+
+sb:RT-03 a owl:NamedIndividual,
+        ahkto:RoofingTile ;
+    rdfs:label "RT-03" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-03> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/roof/roofingtile.pdf> .
+
+sb:RT-04 a owl:NamedIndividual,
+        ahkto:RoofingTile ;
+    rdfs:label "RT-04" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-04> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/roof/roofingtile.pdf> .
+
+sb:RT-05 a owl:NamedIndividual,
+        ahkto:RoofingTile ;
+    rdfs:label "RT-05" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-05> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/roof/roofingtile.pdf> .
+
+sb:RT-06 a owl:NamedIndividual,
+        ahkto:RoofingTile ;
+    rdfs:label "RT-06" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-06> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/roof/roofingtile.pdf> .
+
+sb:SD a owl:NamedIndividual,
+        ahkto:Dome ;
+    rdfs:label "SD" ;
+    ahkto:bounds sb:APS ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/SD> ;
+    ahkto:hasDomeType <https://w3id.org/ahkto/data/sanbarnaba/type/DomeType/SemiDome> .
+
+sb:WF a owl:NamedIndividual,
+        ahkto:Facade ;
+    rdfs:label "WF" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/WF.rcp>,
+        <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/photos/> ;
+    ahkto:hasPart sb:WF-AED-01,
+        sb:WF-AED-02,
+        sb:WF-AED-03,
+        sb:WF-AED-04,
+        sb:WF-AED-05,
+        sb:WF-ECO-01,
+        sb:WF-ECO-02,
+        sb:WF-ECO-03,
+        sb:WF-ECO-04,
+        sb:WF-ENT-01,
+        sb:WF-ENT-02,
+        sb:WF-PED,
+        sb:WF-PI-01,
+        sb:WF-PI-02,
+        sb:WF-PI-03,
+        sb:WF-PI-04,
+        sb:WF-PI-05,
+        sb:WF-PI-06,
+        sb:WF-SCU-01,
+        sb:WF-SCU-02,
+        sb:WF-SCU-03,
+        sb:WF-SCU-04,
+        sb:WF-SER .
+
+sb:WF-AED-01 a owl:NamedIndividual,
+        ahkto:Aedicules ;
+    rdfs:label "WF-AED-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-01> ;
+    ahkto:hasPart sb:WF-SCU-01 .
+
+sb:WF-AED-02 a owl:NamedIndividual,
+        ahkto:Aedicules ;
+    rdfs:label "WF-AED-02" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-02> ;
+    ahkto:hasPart sb:WF-SCU-02 .
+
+sb:WF-AED-03 a owl:NamedIndividual,
+        ahkto:Aedicules ;
+    rdfs:label "WF-AED-03" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-03> ;
+    ahkto:hasPart sb:WF-SCU-03 .
+
+sb:WF-AED-04 a owl:NamedIndividual,
+        ahkto:Aedicules ;
+    rdfs:label "WF-AED-04" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-04> .
+
+sb:WF-AED-05 a owl:NamedIndividual,
+        ahkto:Aedicules ;
+    rdfs:label "WF-AED-05" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-05> ;
+    ahkto:hasPart sb:WF-SCU-04 .
+
+sb:WF-ECO-01 a owl:NamedIndividual,
+        ahkto:EngagedColumn ;
+    rdfs:label "WF-ECO-01" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-01> .
+
+sb:WF-ECO-02 a owl:NamedIndividual,
+        ahkto:EngagedColumn ;
+    rdfs:label "WF-ECO-02" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-02> .
+
+sb:WF-ECO-03 a owl:NamedIndividual,
+        ahkto:EngagedColumn ;
+    rdfs:label "WF-ECO-03" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-03> .
+
+sb:WF-ECO-04 a owl:NamedIndividual,
+        ahkto:EngagedColumn ;
+    rdfs:label "WF-ECO-04" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-04> .
+
+sb:WF-ENT-01 a owl:NamedIndividual,
+        ahkto:Entablature ;
+    rdfs:label "WF-ENT-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01> ;
+    ahkto:hasPart sb:WF-ENT-01-ATR,
+        sb:WF-ENT-01-COR,
+        sb:WF-ENT-01-FRI .
+
+sb:WF-ENT-01-ATR a owl:NamedIndividual,
+        ahkto:Architrave ;
+    rdfs:label "WF-ENT-01-ATR" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01-ATR> .
+
+sb:WF-ENT-01-COR a owl:NamedIndividual,
+        ahkto:Cornice ;
+    rdfs:label "WF-ENT-01-COR" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01-COR> .
+
+sb:WF-ENT-01-FRI a owl:NamedIndividual,
+        ahkto:Frieze ;
+    rdfs:label "WF-ENT-01-FRI" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01-FRI> .
+
+sb:WF-ENT-02 a owl:NamedIndividual,
+        ahkto:Entablature ;
+    rdfs:label "WF-ENT-02" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-02> .
+
+sb:WF-PED a owl:NamedIndividual,
+        ahkto:Pediment ;
+    rdfs:label "WF-PED" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PED> ;
+    ahkto:hasDecorativeFeature sb:WF-PED-ADF ;
+    ahkto:hasPart sb:WF-PED-ACR .
+
+sb:WF-PED-ACR a owl:NamedIndividual,
+        ahkto:Acroteria ;
+    rdfs:label "WF-PED-ACR" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PED-ACR> .
+
+sb:WF-PED-ADF a owl:NamedIndividual,
+        ahkto:ArchitecturalDecorativeFeature ;
+    rdfs:label "WF-PED-ADF" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PED-ADF> .
+
+sb:WF-PI-01 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-PI-01" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-01> .
+
+sb:WF-PI-02 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-PI-02" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-02> .
+
+sb:WF-PI-03 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-PI-03" ;
+    ahkto:hasArchitecturalStratigraphicUnit sb:WF-PI-03-ASU-01 ;
+    ahkto:hasClassicalOrder ahkto:IonicOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-03> .
+
+sb:WF-PI-03-ASU-01 a owl:NamedIndividual,
+        ahkto:ArchitecturalStratigraphicUnit ;
+    rdfs:label "WF-PI-03-ASU-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-03-ASU-01> ;
+    ahkto:hasConstructionTechnique <https://w3id.org/ahkto/data/sanbarnaba/type/ConstructionTechnique/MarbleCladding> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-03-ASU-01.jpg> .
+
+sb:WF-PI-04 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-PI-04" ;
+    ahkto:hasArchitecturalStratigraphicUnit sb:WF-PI-04-ASU-01 ;
+    ahkto:hasClassicalOrder ahkto:IonicOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-04> .
+
+sb:WF-PI-04-ASU-01 a owl:NamedIndividual,
+        ahkto:ArchitecturalStratigraphicUnit ;
+    rdfs:label "WF-PI-04-ASU-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-04-ASU-01> ;
+    ahkto:hasConstructionTechnique <https://w3id.org/ahkto/data/sanbarnaba/type/ConstructionTechnique/MarbleCladding> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-04-ASU-01.jpg> .
+
+sb:WF-PI-05 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-PI-05" ;
+    ahkto:hasArchitecturalStratigraphicUnit sb:WF-PI-05-ASU-01 ;
+    ahkto:hasClassicalOrder ahkto:IonicOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-05> .
+
+sb:WF-PI-05-ASU-01 a owl:NamedIndividual,
+        ahkto:ArchitecturalStratigraphicUnit ;
+    rdfs:label "WF-PI-05-ASU-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-05-ASU-01> ;
+    ahkto:hasConstructionTechnique <https://w3id.org/ahkto/data/sanbarnaba/type/ConstructionTechnique/MarbleCladding> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-05-ASU-01.jpg> .
+
+sb:WF-PI-06 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-PI-06" ;
+    ahkto:hasArchitecturalStratigraphicUnit sb:WF-PI-06-ASU-01 ;
+    ahkto:hasClassicalOrder ahkto:IonicOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-06> .
+
+sb:WF-PI-06-ASU-01 a owl:NamedIndividual,
+        ahkto:ArchitecturalStratigraphicUnit ;
+    rdfs:label "WF-PI-06-ASU-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-06-ASU-01> ;
+    ahkto:hasConstructionTechnique <https://w3id.org/ahkto/data/sanbarnaba/type/ConstructionTechnique/MarbleCladding> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-06-ASU-01.jpg> .
+
+sb:WF-SER a owl:NamedIndividual,
+        ahkto:Serliana ;
+    rdfs:label "WF-SER" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/WF-SER.3dm>,
+        <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/WF-SER.rcp>,
+        <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/WF-SER.rvt>,
+        <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/photos/> ;
+    ahkto:hasPart sb:WF-SER-AR,
+        sb:WF-SER-CO-01,
+        sb:WF-SER-CO-02,
+        sb:WF-SER-CO-03,
+        sb:WF-SER-CO-04,
+        sb:WF-SER-ENT-01,
+        sb:WF-SER-ENT-02,
+        sb:WF-SER-PI-01,
+        sb:WF-SER-PI-02 .
+
+sb:WF-SER-AR a owl:NamedIndividual,
+        ahkto:Arch ;
+    rdfs:label "WF-SER-AR" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-AR> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/arch/WF-SER-AR.rcp> .
+
+sb:WF-SER-CO-01 a owl:NamedIndividual,
+        ahkto:Column ;
+    rdfs:label "WF-SER-CO-01" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-01> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-01.rcp> .
+
+sb:WF-SER-CO-02 a owl:NamedIndividual,
+        ahkto:Column ;
+    rdfs:label "WF-SER-CO-02" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-02> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-02.rcp> .
+
+sb:WF-SER-CO-03 a owl:NamedIndividual,
+        ahkto:Column ;
+    rdfs:label "WF-SER-CO-03" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-03> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-03.rcp> .
+
+sb:WF-SER-CO-04 a owl:NamedIndividual,
+        ahkto:Column ;
+    rdfs:label "WF-SER-CO-04" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-04> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-04.rcp> .
+
+sb:WF-SER-ENT-01 a owl:NamedIndividual,
+        ahkto:Entablature ;
+    rdfs:label "WF-SER-ENT-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-ENT-01> .
+
+sb:WF-SER-ENT-02 a owl:NamedIndividual,
+        ahkto:Entablature ;
+    rdfs:label "WF-SER-ENT-02" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-ENT-02> .
+
+sb:WF-SER-PI-01 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-SER-PI-01" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-PI-01> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/pilaster/WF-SER-PI-01.rcp> .
+
+sb:WF-SER-PI-02 a owl:NamedIndividual,
+        ahkto:Pilaster ;
+    rdfs:label "WF-SER-PI-02" ;
+    ahkto:hasClassicalOrder ahkto:CorinthianOrder ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-PI-02> ;
+    ahkto:hasInformationResource <https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/pilaster/WF-SER-PI-02.rcp> .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/APS> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "APS" ;
+    crm:P190_has_symbolic_content "APS" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/BV> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "BV" ;
+    crm:P190_has_symbolic_content "BV" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/CHO> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "CHO" ;
+    crm:P190_has_symbolic_content "CHO" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "Floor" ;
+    crm:P190_has_symbolic_content "Floor" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor_CobbleSubBase> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "Floor_CobbleSubBase" ;
+    crm:P190_has_symbolic_content "Floor_CobbleSubBase" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor_GravelLayer> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "Floor_GravelLayer" ;
+    crm:P190_has_symbolic_content "Floor_GravelLayer" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/Floor_TerracottaPavingLayer> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "Floor_TerracottaPavingLayer" ;
+    crm:P190_has_symbolic_content "Floor_TerracottaPavingLayer" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/NAV> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "NAV" ;
+    crm:P190_has_symbolic_content "NAV" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/PRE> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "PRE" ;
+    crm:P190_has_symbolic_content "PRE" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/QRV> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "QRV" ;
+    crm:P190_has_symbolic_content "QRV" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RF> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RF" ;
+    crm:P190_has_symbolic_content "RF" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RPV> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RPV" ;
+    crm:P190_has_symbolic_content "RPV" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RT-01" ;
+    crm:P190_has_symbolic_content "RT-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RT-02" ;
+    crm:P190_has_symbolic_content "RT-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-03> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RT-03" ;
+    crm:P190_has_symbolic_content "RT-03" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-04> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RT-04" ;
+    crm:P190_has_symbolic_content "RT-04" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-05> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RT-05" ;
+    crm:P190_has_symbolic_content "RT-05" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/RT-06> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "RT-06" ;
+    crm:P190_has_symbolic_content "RT-06" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/SD> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "SD" ;
+    crm:P190_has_symbolic_content "SD" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/San%20Barnaba> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "San Barnaba" ;
+    crm:P190_has_symbolic_content "San Barnaba" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF" ;
+    crm:P190_has_symbolic_content "WF" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-AED-01" ;
+    crm:P190_has_symbolic_content "WF-AED-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-AED-02" ;
+    crm:P190_has_symbolic_content "WF-AED-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-03> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-AED-03" ;
+    crm:P190_has_symbolic_content "WF-AED-03" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-04> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-AED-04" ;
+    crm:P190_has_symbolic_content "WF-AED-04" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-AED-05> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-AED-05" ;
+    crm:P190_has_symbolic_content "WF-AED-05" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ECO-01" ;
+    crm:P190_has_symbolic_content "WF-ECO-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ECO-02" ;
+    crm:P190_has_symbolic_content "WF-ECO-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-03> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ECO-03" ;
+    crm:P190_has_symbolic_content "WF-ECO-03" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ECO-04> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ECO-04" ;
+    crm:P190_has_symbolic_content "WF-ECO-04" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ENT-01" ;
+    crm:P190_has_symbolic_content "WF-ENT-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01-ATR> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ENT-01-ATR" ;
+    crm:P190_has_symbolic_content "WF-ENT-01-ATR" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01-COR> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ENT-01-COR" ;
+    crm:P190_has_symbolic_content "WF-ENT-01-COR" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-01-FRI> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ENT-01-FRI" ;
+    crm:P190_has_symbolic_content "WF-ENT-01-FRI" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-ENT-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-ENT-02" ;
+    crm:P190_has_symbolic_content "WF-ENT-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PED> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PED" ;
+    crm:P190_has_symbolic_content "WF-PED" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PED-ACR> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PED-ACR" ;
+    crm:P190_has_symbolic_content "WF-PED-ACR" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PED-ADF> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PED-ADF" ;
+    crm:P190_has_symbolic_content "WF-PED-ADF" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-01" ;
+    crm:P190_has_symbolic_content "WF-PI-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-02" ;
+    crm:P190_has_symbolic_content "WF-PI-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-03> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-03" ;
+    crm:P190_has_symbolic_content "WF-PI-03" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-03-ASU-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-03-ASU-01" ;
+    crm:P190_has_symbolic_content "WF-PI-03-ASU-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-04> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-04" ;
+    crm:P190_has_symbolic_content "WF-PI-04" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-04-ASU-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-04-ASU-01" ;
+    crm:P190_has_symbolic_content "WF-PI-04-ASU-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-05> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-05" ;
+    crm:P190_has_symbolic_content "WF-PI-05" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-05-ASU-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-05-ASU-01" ;
+    crm:P190_has_symbolic_content "WF-PI-05-ASU-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-06> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-06" ;
+    crm:P190_has_symbolic_content "WF-PI-06" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-PI-06-ASU-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-PI-06-ASU-01" ;
+    crm:P190_has_symbolic_content "WF-PI-06-ASU-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SCU-01" ;
+    crm:P190_has_symbolic_content "WF-SCU-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SCU-02" ;
+    crm:P190_has_symbolic_content "WF-SCU-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-03> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SCU-03" ;
+    crm:P190_has_symbolic_content "WF-SCU-03" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-04> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SCU-04" ;
+    crm:P190_has_symbolic_content "WF-SCU-04" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER" ;
+    crm:P190_has_symbolic_content "WF-SER" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-AR> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-AR" ;
+    crm:P190_has_symbolic_content "WF-SER-AR" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-CO-01" ;
+    crm:P190_has_symbolic_content "WF-SER-CO-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-CO-02" ;
+    crm:P190_has_symbolic_content "WF-SER-CO-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-03> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-CO-03" ;
+    crm:P190_has_symbolic_content "WF-SER-CO-03" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-CO-04> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-CO-04" ;
+    crm:P190_has_symbolic_content "WF-SER-CO-04" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-ENT-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-ENT-01" ;
+    crm:P190_has_symbolic_content "WF-SER-ENT-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-ENT-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-ENT-02" ;
+    crm:P190_has_symbolic_content "WF-SER-ENT-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-PI-01> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-PI-01" ;
+    crm:P190_has_symbolic_content "WF-SER-PI-01" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SER-PI-02> a owl:NamedIndividual,
+        ahkto:ComponentID ;
+    rdfs:label "WF-SER-PI-02" ;
+    crm:P190_has_symbolic_content "WF-SER-PI-02" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/sanbarnaba/documents/history.pdf> a owl:NamedIndividual,
+        ahkto:Text ;
+    rdfs:label "history.pdf" ;
+    dcterms:identifier "resources/sanbarnaba/documents/history.pdf" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/sanbarnaba/photos/> a owl:NamedIndividual,
+        ahkto:Photograph ;
+    rdfs:label "photos" ;
+    dcterms:identifier "resources/sanbarnaba/photos/" ;
+    rdfs:comment "Provisional directory-level resource reference; individual files have not been enumerated."@en .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/sanbarnaba/pointclouds/site.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "site.rcp" ;
+    dcterms:identifier "resources/sanbarnaba/pointclouds/site.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/WF.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF.rcp" ;
+    dcterms:identifier "resources/westfacade/WF.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/photos/> a owl:NamedIndividual,
+        ahkto:Photograph ;
+    rdfs:label "photos" ;
+    dcterms:identifier "resources/westfacade/photos/" ;
+    rdfs:comment "Provisional directory-level resource reference; individual files have not been enumerated."@en .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-03-ASU-01.jpg> a owl:NamedIndividual,
+        ahkto:Photograph ;
+    rdfs:label "WF-PI-03-ASU-01.jpg" ;
+    dcterms:identifier "resources/westfacade/pilaster/WF-PI-03-ASU-01.jpg" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-04-ASU-01.jpg> a owl:NamedIndividual,
+        ahkto:Photograph ;
+    rdfs:label "WF-PI-04-ASU-01.jpg" ;
+    dcterms:identifier "resources/westfacade/pilaster/WF-PI-04-ASU-01.jpg" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-05-ASU-01.jpg> a owl:NamedIndividual,
+        ahkto:Photograph ;
+    rdfs:label "WF-PI-05-ASU-01.jpg" ;
+    dcterms:identifier "resources/westfacade/pilaster/WF-PI-05-ASU-01.jpg" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/pilaster/WF-PI-06-ASU-01.jpg> a owl:NamedIndividual,
+        ahkto:Photograph ;
+    rdfs:label "WF-PI-06-ASU-01.jpg" ;
+    dcterms:identifier "resources/westfacade/pilaster/WF-PI-06-ASU-01.jpg" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/WF-SER.3dm> a owl:NamedIndividual,
+        ahkto:GeometricModel ;
+    rdfs:label "WF-SER.3dm" ;
+    dcterms:identifier "resources/westfacade/serliana/WF-SER.3dm" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/WF-SER.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/WF-SER.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/WF-SER.rvt> a owl:NamedIndividual,
+        ahkto:BIMModel ;
+    rdfs:label "WF-SER.rvt" ;
+    dcterms:identifier "resources/westfacade/serliana/WF-SER.rvt" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/arch/WF-SER-AR.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER-AR.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/arch/WF-SER-AR.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-01.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER-CO-01.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/column/WF-SER-CO-01.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-02.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER-CO-02.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/column/WF-SER-CO-02.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-03.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER-CO-03.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/column/WF-SER-CO-03.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/column/WF-SER-CO-04.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER-CO-04.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/column/WF-SER-CO-04.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/photos/> a owl:NamedIndividual,
+        ahkto:Photograph ;
+    rdfs:label "photos" ;
+    dcterms:identifier "resources/westfacade/serliana/photos/" ;
+    rdfs:comment "Provisional directory-level resource reference; individual files have not been enumerated."@en .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/pilaster/WF-SER-PI-01.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER-PI-01.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/pilaster/WF-SER-PI-01.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/westfacade/serliana/pilaster/WF-SER-PI-02.rcp> a owl:NamedIndividual,
+        ahkto:PointCloud ;
+    rdfs:label "WF-SER-PI-02.rcp" ;
+    dcterms:identifier "resources/westfacade/serliana/pilaster/WF-SER-PI-02.rcp" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/type/DomeType/SemiDome> a owl:NamedIndividual,
+        ahkto:DomeType ;
+    rdfs:label "Semi-dome" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/BarrelVault> a owl:NamedIndividual,
+        ahkto:VaultType ;
+    rdfs:label "Barrel Vault" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/QuadripartiteRibVault> a owl:NamedIndividual,
+        ahkto:VaultType ;
+    rdfs:label "Quadripartite Rib Vault" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/type/VaultType/RectangularPavilionVault> a owl:NamedIndividual,
+        ahkto:VaultType ;
+    rdfs:label "Rectangular Pavilion Vault" .
+
+sb:NAV a owl:NamedIndividual,
+        ahkto:Nave ;
+    rdfs:label "NAV" ;
+    ahkto:adjacentTo sb:PRE ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/NAV> .
+
+sb:WF-SCU-01 a owl:NamedIndividual,
+        ahkto:SculptureObject ;
+    rdfs:label "WF-SCU-01" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-01> .
+
+sb:WF-SCU-02 a owl:NamedIndividual,
+        ahkto:SculptureObject ;
+    rdfs:label "WF-SCU-02" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-02> .
+
+sb:WF-SCU-03 a owl:NamedIndividual,
+        ahkto:SculptureObject ;
+    rdfs:label "WF-SCU-03" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-03> .
+
+sb:WF-SCU-04 a owl:NamedIndividual,
+        ahkto:SculptureObject ;
+    rdfs:label "WF-SCU-04" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/WF-SCU-04> .
+
+sb:APS a owl:NamedIndividual,
+        ahkto:Apse ;
+    rdfs:label "APS" ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/APS> .
+
+sb:CHO a owl:NamedIndividual,
+        ahkto:Choir ;
+    rdfs:label "CHO" ;
+    ahkto:adjacentTo sb:APS ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/CHO> .
+
+sb:PRE a owl:NamedIndividual,
+        ahkto:Presbytery ;
+    rdfs:label "PRE" ;
+    ahkto:adjacentTo sb:CHO ;
+    ahkto:hasComponentID <https://w3id.org/ahkto/data/sanbarnaba/identifier/PRE> .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/floor/constructionlayers.pdf> a owl:NamedIndividual,
+        ahkto:Text ;
+    rdfs:label "constructionlayers.pdf" ;
+    dcterms:identifier "resources/floor/constructionlayers.pdf" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/type/ConstructionTechnique/MarbleCladding> a owl:NamedIndividual,
+        ahkto:ConstructionTechnique ;
+    rdfs:label "Marble Cladding" .
+
+<https://w3id.org/ahkto/data/sanbarnaba/resources/roof/roofingtile.pdf> a owl:NamedIndividual,
+        ahkto:Text ;
+    rdfs:label "roofingtile.pdf" ;
+    dcterms:identifier "resources/roof/roofingtile.pdf" .
+
