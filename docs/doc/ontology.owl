@@ -1,16 +1,24 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="https://wanqin-liu.github.io/ahkto/"
-     xml:base="https://wanqin-liu.github.io/ahkto/"
+<rdf:RDF xmlns="https://w3id.org/ahkto/"
+     xml:base="https://w3id.org/ahkto/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-     xmlns:ahkto="https://wanqin-liu.github.io/ahkto/">
-    <owl:Ontology rdf:about="https://wanqin-liu.github.io/ahkto/">
-        <owl:versionIRI rdf:resource="https://wanqin-liu.github.io/ahkto/0.1.0"/>
+     xmlns:ahkto="https://w3id.org/ahkto/"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://w3id.org/ahkto/">
+        <owl:versionIRI rdf:resource="https://w3id.org/ahkto/0.2.1"/>
         <owl:imports rdf:resource="http://www.cidoc-crm.org/cidoc-crm/owl/7.1.3/"/>
+        <terms:contributor>Fabrizio Banfi
+Angelo Giuseppe Landi</terms:contributor>
+        <terms:creator>Wanqin Liu</terms:creator>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:title>Architectural Heritage Knowledge and Topology Ontology (AHKTO)</terms:title>
+        <rdfs:seeAlso rdf:resource="https://github.com/wanqin-liu/ahkto"/>
+        <owl:versionInfo>0.2.1</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -27,6 +35,41 @@
     
 
 
+    <!-- http://purl.org/dc/terms/contributor -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
     <!-- http://www.w3.org/2004/02/skos/core#scopeNote -->
 
 
@@ -34,10 +77,10 @@
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasAATReference -->
+    <!-- https://w3id.org/ahkto/hasAATReference -->
 
 
-    <owl:AnnotationProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasAATReference">
+    <owl:AnnotationProperty rdf:about="https://w3id.org/ahkto/hasAATReference">
         <skos:scopeNote xml:lang="en">Associates an ontology class with a corresponding concept in the Getty Art &amp; Architecture Thesaurus (AAT) as a terminological reference. This annotation supports terminology reuse and traceability without asserting semantic equivalence or a formal class-level mapping.</skos:scopeNote>
     </owl:AnnotationProperty>
     
@@ -55,185 +98,193 @@
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/adjacentTo -->
+    <!-- https://w3id.org/ahkto/adjacentTo -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/adjacentTo">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/adjacentTo">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P122_borders_with"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
         <rdfs:label xml:lang="en">is adjacent to</rdfs:label>
         <skos:scopeNote xml:lang="en">Relates two distinct spaces that meet at a common boundary. The relation reads in either direction and does not require a doorway between the spaces.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/bounds -->
+    <!-- https://w3id.org/ahkto/bounds -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/bounds">
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/bounds">
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isBoundedBy"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
         <rdfs:label xml:lang="en">bounds</rdfs:label>
         <skos:scopeNote xml:lang="en">Relates an architectural element to a space whose boundary it defines in whole or in part.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/containsArchitecturalSpace -->
+    <!-- https://w3id.org/ahkto/containsArchitecturalSpace -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/containsArchitecturalSpace">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/containsArchitecturalSpace">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P89i_contains"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isContainedAsAnArchitecturalSpaceIn"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Storey"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isContainedAsAnArchitecturalSpaceIn"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalSpace"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Storey"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
         <rdfs:label xml:lang="en">contains architectural space</rdfs:label>
-        <skos:scopeNote xml:lang="en">Relates a storey to an architectural space lying within its spatial extent.</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">Relates a storey or an architectural space to an architectural space whose entire spatial extent lies within it. The domain is the union of ahkto:Storey and ahkto:ArchitecturalSpace; a containing entity need not be an instance of both classes. This property supports nested spatial organisation and does not express physical part-whole composition. Partial overlap alone is represented by ahkto: intersects with.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/containsElement -->
+    <!-- https://w3id.org/ahkto/containsElement -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/containsElement">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/containsElement">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P53i_is_former_or_current_location_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isContainedAsAnElementIn"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isContainedAsAnElementIn"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">contains element</rdfs:label>
         <skos:scopeNote xml:lang="en">Records an architectural element located within the space. Boundary elements are documented with is bounded by when that is the observed relationship.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/containsSculpture -->
+    <!-- https://w3id.org/ahkto/containsSculpture -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/containsSculpture">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/containsSculpture">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P53i_is_former_or_current_location_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isContainedAsASculptureIn"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/SculptureObject"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isContainedAsASculptureIn"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/SculptureObject"/>
         <rdfs:label xml:lang="en">contains sculpture</rdfs:label>
         <skos:scopeNote xml:lang="en">Records the location of a sculptural object in a space. It applies to both freestanding and installed objects.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasArchType -->
+    <!-- https://w3id.org/ahkto/hasArchType -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasArchType">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasArchType">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isArchTypeOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Arch"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchType"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isArchTypeOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Arch"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchType"/>
         <rdfs:label xml:lang="en">has arch type</rdfs:label>
         <skos:scopeNote xml:lang="en">Assigns a form or construction category to an individual arch.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasArchitecturalDecorationType -->
+    <!-- https://w3id.org/ahkto/hasArchitecturalDecorationType -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasArchitecturalDecorationType">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasArchitecturalDecorationType">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isArchitecturalDecorationTypeOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorativeFeature"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorationType"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isArchitecturalDecorationTypeOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalDecorativeFeature"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalDecorationType"/>
         <rdfs:label xml:lang="en">has architectural decoration type</rdfs:label>
         <skos:scopeNote xml:lang="en">Classifies a decorative feature by a recorded aspect of its medium, form or motif.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasArchitecturalSpace -->
+    <!-- https://w3id.org/ahkto/hasArchitecturalSpace -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasArchitecturalSpace">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasArchitecturalSpace">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P59_has_section"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isArchitecturalSpaceOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isArchitecturalSpaceOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Building"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
         <rdfs:label xml:lang="en">has architectural space</rdfs:label>
         <skos:scopeNote xml:lang="en">Relates a building to an identifiable architectural space belonging to it. This relation can describe a space extending across several storeys.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasArchitecturalStratigraphicUnit -->
+    <!-- https://w3id.org/ahkto/hasArchitecturalStratigraphicUnit -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasArchitecturalStratigraphicUnit">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasArchitecturalStratigraphicUnit">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isArchitecturalStratigraphicUnitOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isArchitecturalStratigraphicUnitOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
         <rdfs:label xml:lang="en">has architectural stratigraphic unit</rdfs:label>
         <skos:scopeNote xml:lang="en">Relates an element to a recognisable portion of its fabric interpreted as evidence of construction, repair or alteration.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasArchitecturalStyle -->
+    <!-- https://w3id.org/ahkto/hasArchitecturalStyle -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasArchitecturalStyle">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasArchitecturalStyle">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isArchitecturalStyleOf"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isArchitecturalStyleOf"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/Building"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Building"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalStyle"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalStyle"/>
         <rdfs:label xml:lang="en">has architectural style</rdfs:label>
         <skos:scopeNote xml:lang="en">This property relates a building or an architectural element to an architectural style that characterises its formal composition, design principles, or decorative expression. Different architectural styles may be associated with the same building or element, reflecting stylistic variations, historical alterations, or later interventions. The assignment represents a stylistic classification and does not necessarily indicate the date of construction..</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasBuildingType -->
+    <!-- https://w3id.org/ahkto/hasBuildingType -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasBuildingType">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasBuildingType">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isBuildingTypeOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/BuildingType"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isBuildingTypeOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Building"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/BuildingType"/>
         <rdfs:label xml:lang="en">has building type</rdfs:label>
         <skos:scopeNote xml:lang="en">Classifies a building according to its use, function or architectural organisation.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasClassicalOrder -->
+    <!-- https://w3id.org/ahkto/hasClassicalOrder -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasClassicalOrder">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasClassicalOrder">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isClassicalOrderOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ClassicalOrder"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isClassicalOrderOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ClassicalOrder"/>
         <rdfs:label xml:lang="en">has classical order</rdfs:label>
         <skos:scopeNote xml:lang="en">This property relates an architectural element to a classical architectural order identified through its formal characteristics, proportions, and decorative details. It supports the classification of elements associated with the Doric, Ionic, Corinthian, Tuscan, or Composite orders, including columns, pilasters, capitals, and entablatures. The assignment reflects the architectural characteristics of the element and does not necessarily imply that it belongs to a complete classical order system.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasComponentID -->
+    <!-- https://w3id.org/ahkto/hasComponentID -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasComponentID">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasComponentID">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isComponentIDOf"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isComponentIDOf"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -242,128 +293,128 @@
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ComponentID"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ComponentID"/>
         <rdfs:label xml:lang="en">has component id</rdfs:label>
         <skos:scopeNote xml:lang="en">Associates an instance of E24 Physical Human-Made Thing or E53 Place with a component identifier assigned within a particular recording system. In AHKTO this covers physical architectural entities and spatial entities; the domain is the union of the two CRM classes.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasConstructionTechnique -->
+    <!-- https://w3id.org/ahkto/hasConstructionTechnique -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasConstructionTechnique">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasConstructionTechnique">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isConstructionTechniqueOf"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isConstructionTechniqueOf"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/Building"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Building"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ConstructionalLayer"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ConstructionTechnique"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ConstructionTechnique"/>
         <rdfs:label xml:lang="en">has construction technique</rdfs:label>
         <skos:scopeNote xml:lang="en">Records a construction technique used to form or assemble a building, architectural element, architectural stratigraphic unit, constructional layer or discrete building unit.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasConstructionalLayer -->
+    <!-- https://w3id.org/ahkto/hasConstructionalLayer -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasConstructionalLayer">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasConstructionalLayer">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isConstructionalLayerOf"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isConstructionalLayerOf"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ConstructionalLayer"/>
         <rdfs:label xml:lang="en">has constructional layer</rdfs:label>
         <skos:scopeNote xml:lang="en">Identifies a material layer within an element or a stratigraphic unit. Use evidence of position, fabric or function to distinguish the layer.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasDecorativeFeature -->
+    <!-- https://w3id.org/ahkto/hasDecorativeFeature -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasDecorativeFeature">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasDecorativeFeature">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isDecorativeFeatureOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorativeFeature"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isDecorativeFeatureOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalDecorativeFeature"/>
         <rdfs:label xml:lang="en">has decorative feature</rdfs:label>
         <skos:scopeNote xml:lang="en">Identifies decoration executed on or in the material of an element and dependent on that support.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasDiscreteBuildingUnit -->
+    <!-- https://w3id.org/ahkto/hasDiscreteBuildingUnit -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasDiscreteBuildingUnit">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasDiscreteBuildingUnit">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isDiscreteBuildingUnitOf"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isDiscreteBuildingUnitOf"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ConstructionalLayer"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:label xml:lang="en">has discrete building unit</rdfs:label>
         <skos:scopeNote xml:lang="en">Identifies an individual piece of construction fabric within any of the three stated domains. Multiple descriptions may refer to the same physical unit.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasDomeType -->
+    <!-- https://w3id.org/ahkto/hasDomeType -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasDomeType">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasDomeType">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isDomeTypeOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Dome"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/DomeType"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isDomeTypeOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Dome"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/DomeType"/>
         <rdfs:label xml:lang="en">has dome type</rdfs:label>
         <skos:scopeNote xml:lang="en">Assigns a form or construction category to an individual dome.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasElement -->
+    <!-- https://w3id.org/ahkto/hasElement -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasElement">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasElement">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isElementOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isElementOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Building"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">has element</rdfs:label>
         <skos:scopeNote xml:lang="en">Relates a building to a physical element of its fabric. Record the host building even when the element also bounds two spaces.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasInformationResource -->
+    <!-- https://w3id.org/ahkto/hasInformationResource -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasInformationResource">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasInformationResource">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P67i_is_referred_to_by"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isInformationResourceOf"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isInformationResourceOf"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -385,32 +436,32 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasMasonryUnitType -->
+    <!-- https://w3id.org/ahkto/hasMasonryUnitType -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasMasonryUnitType">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasMasonryUnitType">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isMasonryUnitTypeOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/MasonryUnit"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/MasonryUnitType"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isMasonryUnitTypeOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/MasonryUnit"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/MasonryUnitType"/>
         <rdfs:label xml:lang="en">has masonry unit type</rdfs:label>
         <skos:scopeNote xml:lang="en">Classifies an individual masonry unit by its manufacture, form or constructional use.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasPart -->
+    <!-- https://w3id.org/ahkto/hasPart -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasPart">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasPart">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isPartOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isPartOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/SculptureObject"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/SculptureObject"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:range>
@@ -420,78 +471,78 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasStorey -->
+    <!-- https://w3id.org/ahkto/hasStorey -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasStorey">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasStorey">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P59_has_section"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isStoreyOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Storey"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isStoreyOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Building"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Storey"/>
         <rdfs:label xml:lang="en">has storey</rdfs:label>
         <skos:scopeNote xml:lang="en">Identifies a level within the vertical organisation of a building.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/hasVaultType -->
+    <!-- https://w3id.org/ahkto/hasVaultType -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/hasVaultType">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/hasVaultType">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2_has_type"/>
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/isVaultTypeOf"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Vault"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/VaultType"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/isVaultTypeOf"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Vault"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/VaultType"/>
         <rdfs:label xml:lang="en">has vault type</rdfs:label>
         <skos:scopeNote xml:lang="en">Assigns a geometric or structural category to an individual vault.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/intersectsArchitecturalSpace -->
+    <!-- https://w3id.org/ahkto/intersectsArchitecturalSpace -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/intersectsArchitecturalSpace">
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/intersectsArchitecturalSpace">
+        <owl:inverseOf rdf:resource="https://w3id.org/ahkto/intersectsElement"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
         <rdfs:label xml:lang="en">intersects architectural space</rdfs:label>
         <skos:scopeNote xml:lang="en">Relates an architectural element to a space when the element crosses the spatial boundary and extends into the interior.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/intersectsElement -->
+    <!-- https://w3id.org/ahkto/intersectsElement -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/intersectsElement">
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/intersectsArchitecturalSpace"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/intersectsElement">
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">intersects element</rdfs:label>
         <skos:scopeNote xml:lang="en">Relates a space to an architectural element whose physical volume crosses the boundary of the space and extends into its interior.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/intersectsWith -->
+    <!-- https://w3id.org/ahkto/intersectsWith -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/intersectsWith">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/intersectsWith">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P121_overlaps_with"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/Storey"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalSpace"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Storey"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/Storey"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalSpace"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Storey"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:range>
@@ -501,69 +552,69 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isArchTypeOf -->
+    <!-- https://w3id.org/ahkto/isArchTypeOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isArchTypeOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isArchTypeOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchType"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Arch"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchType"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Arch"/>
         <rdfs:label xml:lang="en">is arch type of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasArchType. Read from the object to the subject: Assigns a form or construction category to an individual arch.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isArchitecturalDecorationTypeOf -->
+    <!-- https://w3id.org/ahkto/isArchitecturalDecorationTypeOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isArchitecturalDecorationTypeOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isArchitecturalDecorationTypeOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorationType"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorativeFeature"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalDecorationType"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalDecorativeFeature"/>
         <rdfs:label xml:lang="en">is architectural decoration type of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasArchitecturalDecorationType. Read from the object to the subject: Classifies a decorative feature by a recorded aspect of its medium, form or motif.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isArchitecturalSpaceOf -->
+    <!-- https://w3id.org/ahkto/isArchitecturalSpaceOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isArchitecturalSpaceOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isArchitecturalSpaceOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P59i_is_located_on_or_within"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Building"/>
         <rdfs:label xml:lang="en">is architectural space of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasArchitecturalSpace. Read from the object to the subject: Relates a building to an identifiable architectural space belonging to it. This relation can describe a space extending across several storeys.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isArchitecturalStratigraphicUnitOf -->
+    <!-- https://w3id.org/ahkto/isArchitecturalStratigraphicUnitOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isArchitecturalStratigraphicUnitOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isArchitecturalStratigraphicUnitOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">is architectural stratigraphic unit of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasArchitecturalStratigraphicUnit. Read from the object to the subject: Relates an element to a recognisable portion of its fabric interpreted as evidence of construction, repair or alteration.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isArchitecturalStyleOf -->
+    <!-- https://w3id.org/ahkto/isArchitecturalStyleOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isArchitecturalStyleOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isArchitecturalStyleOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalStyle"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalStyle"/>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/Building"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Building"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:range>
@@ -573,51 +624,50 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isBoundedBy -->
+    <!-- https://w3id.org/ahkto/isBoundedBy -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isBoundedBy">
-        <owl:inverseOf rdf:resource="https://wanqin-liu.github.io/ahkto/bounds"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isBoundedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">is bounded by</rdfs:label>
         <skos:scopeNote xml:lang="en">Identifies an element that defines part of a space’s boundary. An open or partially enclosed space can have recorded boundaries.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isBuildingTypeOf -->
+    <!-- https://w3id.org/ahkto/isBuildingTypeOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isBuildingTypeOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isBuildingTypeOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/BuildingType"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/BuildingType"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Building"/>
         <rdfs:label xml:lang="en">is building type of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasBuildingType. Read from the object to the subject: Classifies a building according to its use, function or architectural organisation.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isClassicalOrderOf -->
+    <!-- https://w3id.org/ahkto/isClassicalOrderOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isClassicalOrderOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isClassicalOrderOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ClassicalOrder"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ClassicalOrder"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">is classical order of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasClassicalOrder. Read from the object to the subject: This property relates an architectural element to a classical architectural order identified through its formal characteristics, proportions, and decorative details. It supports the classification of elements associated with the Doric, Ionic, Corinthian, Tuscan, or Composite orders, including columns, pilasters, capitals, and entablatures. The assignment reflects the architectural characteristics of the element and does not necessarily imply that it belongs to a complete classical order system.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isComponentIDOf -->
+    <!-- https://w3id.org/ahkto/isComponentIDOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isComponentIDOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isComponentIDOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P1i_identifies"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ComponentID"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ComponentID"/>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
@@ -632,20 +682,20 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isConstructionTechniqueOf -->
+    <!-- https://w3id.org/ahkto/isConstructionTechniqueOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isConstructionTechniqueOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isConstructionTechniqueOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ConstructionTechnique"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ConstructionTechnique"/>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/Building"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Building"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ConstructionalLayer"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:range>
@@ -655,17 +705,17 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isConstructionalLayerOf -->
+    <!-- https://w3id.org/ahkto/isConstructionalLayerOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isConstructionalLayerOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isConstructionalLayerOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ConstructionalLayer"/>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:range>
@@ -675,70 +725,77 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isContainedAsASculptureIn -->
+    <!-- https://w3id.org/ahkto/isContainedAsASculptureIn -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isContainedAsASculptureIn">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isContainedAsASculptureIn">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/SculptureObject"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/SculptureObject"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
         <rdfs:label xml:lang="en">is contained as a sculpture in</rdfs:label>
         <skos:scopeNote xml:lang="en">Identifies the architectural space in which a sculpture object is located.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isContainedAsAnArchitecturalSpaceIn -->
+    <!-- https://w3id.org/ahkto/isContainedAsAnArchitecturalSpaceIn -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isContainedAsAnArchitecturalSpaceIn">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isContainedAsAnArchitecturalSpaceIn">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P89_falls_within"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Storey"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalSpace"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/Storey"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
         <rdfs:label xml:lang="en">is contained as an architectural space in</rdfs:label>
-        <skos:scopeNote xml:lang="en">Identifies the storey within whose spatial extent an architectural space lies.</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">Identifies the storey or architectural space within whose spatial extent an architectural space lies. This is the inverse of ahkto: contains architectural space and carries the same requirement of spatial containment. Its range is the union of ahkto:Storey and ahkto:ArchitecturalSpace.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isContainedAsAnElementIn -->
+    <!-- https://w3id.org/ahkto/isContainedAsAnElementIn -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isContainedAsAnElementIn">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isContainedAsAnElementIn">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
         <rdfs:label xml:lang="en">is contained as an element in</rdfs:label>
         <skos:scopeNote xml:lang="en">Identifies the architectural space containing an architectural element.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isDecorativeFeatureOf -->
+    <!-- https://w3id.org/ahkto/isDecorativeFeatureOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isDecorativeFeatureOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isDecorativeFeatureOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorativeFeature"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalDecorativeFeature"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">is decorative feature of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasDecorativeFeature. Read from the object to the subject: Identifies decoration executed on or in the material of an element and dependent on that support.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isDiscreteBuildingUnitOf -->
+    <!-- https://w3id.org/ahkto/isDiscreteBuildingUnitOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isDiscreteBuildingUnitOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isDiscreteBuildingUnitOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:range>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ConstructionalLayer"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:range>
@@ -748,36 +805,36 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isDomeTypeOf -->
+    <!-- https://w3id.org/ahkto/isDomeTypeOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isDomeTypeOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isDomeTypeOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/DomeType"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Dome"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/DomeType"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Dome"/>
         <rdfs:label xml:lang="en">is dome type of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasDomeType. Read from the object to the subject: Assigns a form or construction category to an individual dome.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isElementOf -->
+    <!-- https://w3id.org/ahkto/isElementOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isElementOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isElementOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Building"/>
         <rdfs:label xml:lang="en">is element of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasElement. Read from the object to the subject: Relates a building to a physical element of its fabric. Record the host building even when the element also bounds two spaces.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isInformationResourceOf -->
+    <!-- https://w3id.org/ahkto/isInformationResourceOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isInformationResourceOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isInformationResourceOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P67_refers_to"/>
         <rdfs:domain rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:range>
@@ -794,59 +851,59 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isMasonryUnitTypeOf -->
+    <!-- https://w3id.org/ahkto/isMasonryUnitTypeOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isMasonryUnitTypeOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isMasonryUnitTypeOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/MasonryUnitType"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/MasonryUnit"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/MasonryUnitType"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/MasonryUnit"/>
         <rdfs:label xml:lang="en">is masonry unit type of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasMasonryUnitType. Read from the object to the subject: Classifies an individual masonry unit by its manufacture, form or constructional use.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isPartOf -->
+    <!-- https://w3id.org/ahkto/isPartOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isPartOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isPartOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
-                    <rdf:Description rdf:about="https://wanqin-liu.github.io/ahkto/SculptureObject"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/ArchitecturalElement"/>
+                    <rdf:Description rdf:about="https://w3id.org/ahkto/SculptureObject"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">is part of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasPart. Read from the object to the subject: Relates an element to a constituent element or an incorporated sculpture. Installation as part of the host distinguishes this relation from the presence of an object in the same room.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isStoreyOf -->
+    <!-- https://w3id.org/ahkto/isStoreyOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isStoreyOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isStoreyOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P59i_is_located_on_or_within"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/Storey"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Building"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/Storey"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Building"/>
         <rdfs:label xml:lang="en">is storey of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasStorey. Read from the object to the subject: Identifies a level within the vertical organisation of a building.</skos:scopeNote>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/isVaultTypeOf -->
+    <!-- https://w3id.org/ahkto/isVaultTypeOf -->
 
 
-    <owl:ObjectProperty rdf:about="https://wanqin-liu.github.io/ahkto/isVaultTypeOf">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ahkto/isVaultTypeOf">
         <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P2i_is_type_of"/>
-        <rdfs:domain rdf:resource="https://wanqin-liu.github.io/ahkto/VaultType"/>
-        <rdfs:range rdf:resource="https://wanqin-liu.github.io/ahkto/Vault"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ahkto/VaultType"/>
+        <rdfs:range rdf:resource="https://w3id.org/ahkto/Vault"/>
         <rdfs:label xml:lang="en">is vault type of</rdfs:label>
         <skos:scopeNote xml:lang="en">Inverse of ahkto:hasVaultType. Read from the object to the subject: Assigns a geometric or structural category to an individual vault.</skos:scopeNote>
     </owl:ObjectProperty>
@@ -865,11 +922,11 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Acroteria -->
+    <!-- https://w3id.org/ahkto/Acroteria -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Acroteria">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Acroteria">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Acroteria</rdfs:label>
         <skos:scopeNote xml:lang="en">An ornament placed at the summit or at a lower corner of a pediment. Each ornament can be recorded individually, whether it takes the form of foliage, a figure or another sculptural motif.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002214"/>
@@ -877,11 +934,11 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Aedicules -->
+    <!-- https://w3id.org/ahkto/Aedicules -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Aedicules">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalAssemblies"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Aedicules">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalAssemblies"/>
         <rdfs:label xml:lang="en">Aedicules</rdfs:label>
         <skos:scopeNote xml:lang="en">A small shrine or architectural frame that gives a niche, image or opening the form of a miniature building. Supports and a crowning member define the frame.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002574"/>
@@ -889,11 +946,35 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Arch -->
+    <!-- https://w3id.org/ahkto/Aisle -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Arch">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Aisle">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Aisle</rdfs:label>
+        <skos:scopeNote xml:lang="en">A longitudinal architectural space alongside a nave, choir or other principal space, commonly separated from it by columns, piers or an arcade. It may provide circulation or accommodate subsidiary liturgical functions.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300004284"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Apse -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Apse">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Apse</rdfs:label>
+        <skos:scopeNote xml:lang="en">An architectural space forming a semicircular or polygonal termination of a larger space, commonly at the end of a church choir, nave or aisle. The class identifies the spatial region; its enclosing wall and vault are recorded as architectural elements.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300004607"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Arch -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Arch">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Arch</rdfs:label>
         <skos:scopeNote xml:lang="en">A curved or pointed construction spanning an opening and transmitting load to supports at its springings. Its constituent voussoirs may be recorded individually.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300000994"/>
@@ -901,10 +982,10 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchType -->
+    <!-- https://w3id.org/ahkto/ArchType -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchType">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchType">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Arch Type</rdfs:label>
         <skos:scopeNote xml:lang="en">A controlled concept used to classify an arch by a stated criterion such as profile or construction.</skos:scopeNote>
@@ -912,21 +993,21 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchitecturalAssemblies -->
+    <!-- https://w3id.org/ahkto/ArchitecturalAssemblies -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalAssemblies">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchitecturalAssemblies">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Architectural Assemblies</rdfs:label>
         <skos:scopeNote xml:lang="en">An arrangement of architectural elements identifiable as a single composition. Its identity depends on how the members work together, even where individual elements also have records.</skos:scopeNote>
     </owl:Class>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchitecturalDecorationType -->
+    <!-- https://w3id.org/ahkto/ArchitecturalDecorationType -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorationType">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchitecturalDecorationType">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Architectural Decoration Type</rdfs:label>
         <skos:scopeNote xml:lang="en">A controlled concept classifying an architectural decorative feature by its form, medium or motif. The same concept may describe decorative features on different supporting elements.</skos:scopeNote>
@@ -934,10 +1015,10 @@ This property establishes a general semantic association between a physical huma
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchitecturalDecorativeFeature -->
+    <!-- https://w3id.org/ahkto/ArchitecturalDecorativeFeature -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalDecorativeFeature">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchitecturalDecorativeFeature">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
         <rdfs:label xml:lang="en">Architectural Decorative Feature</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable decorative features intentionally created on or within architectural elements through human activity. Such features are physically integrated with their supporting architectural elements and cannot be separated from them without altering their physical integrity.
@@ -948,10 +1029,10 @@ Instances of this class may include figurative paintings, frescoes, graffiti, ca
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchitecturalElement -->
+    <!-- https://w3id.org/ahkto/ArchitecturalElement -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalElement">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchitecturalElement">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
         <rdfs:label xml:lang="en">Architectural Element</rdfs:label>
         <skos:scopeNote xml:lang="en">A physically identifiable element of an architectural work, distinguished by its architectural form, function, or constructional characteristics, whether or not it constitutes an independently manufactured or assembled unit.</skos:scopeNote>
@@ -960,10 +1041,10 @@ Instances of this class may include figurative paintings, frescoes, graffiti, ca
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchitecturalSpace -->
+    <!-- https://w3id.org/ahkto/ArchitecturalSpace -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalSpace">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchitecturalSpace">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
         <rdfs:label xml:lang="en">Architectural Space</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable spatial regions within or associated with architectural works, defined by their architectural configuration, spatial boundaries, or architectural functions. Instances of this class may be enclosed, partially enclosed, or open spaces, including rooms, halls, corridors, naves, chapels, and courtyards.
@@ -976,10 +1057,10 @@ Instances of this class may be associated with a building as a whole or with a p
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit -->
+    <!-- https://w3id.org/ahkto/ArchitecturalStratigraphicUnit -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStratigraphicUnit">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchitecturalStratigraphicUnit">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
         <rdfs:label xml:lang="en">Architectural Stratigraphic Unit</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises physically identifiable portions of historic buildings formed through distinguishable episodes of human construction, reconstruction, modification, or repair. Each instance represents a stratigraphically coherent physical unit, which may consist of multiple materials or construction elements, with recognizable boundaries or discontinuities that distinguish it from adjacent building fabric and provide evidence of its formation history.
@@ -989,10 +1070,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ArchitecturalStyle -->
+    <!-- https://w3id.org/ahkto/ArchitecturalStyle -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ArchitecturalStyle">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ArchitecturalStyle">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Architectural Style</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises controlled concepts used to classify buildings, architectural elements, architectural stratigraphic units, constructional layers and discrete building units according to characteristic formal, compositional and decorative features associated with recognised architectural styles or historical traditions. Stylistic categories may be identified through architectural design, proportions, ornamentation and other morphological characteristics. An entity may be associated with multiple architectural styles where construction, modification or restoration reflects different stylistic influences.</skos:scopeNote>
@@ -1000,11 +1081,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Architrave -->
+    <!-- https://w3id.org/ahkto/Architrave -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Architrave">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Architrave">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Architrave</rdfs:label>
         <skos:scopeNote xml:lang="en">In the context of a classical entablature, the lowermost horizontal division immediately above the supports.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001780"/>
@@ -1012,11 +1093,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Ashlar -->
+    <!-- https://w3id.org/ahkto/Ashlar -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Ashlar">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Ashlar">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:label xml:lang="en">Ashlar</rdfs:label>
         <skos:scopeNote xml:lang="en">An individual dressed building stone with accurately worked bedding and joint faces. Here the record identifies a block within the masonry.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300011701"/>
@@ -1024,10 +1105,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Audio -->
+    <!-- https://w3id.org/ahkto/Audio -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Audio">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Audio">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">Audio</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable information resources whose content is primarily expressed through sound. It includes audio recordings, oral histories, interviews, spoken narratives, and environmental or architectural sound recordings associated with built heritage. Audio resources may document actual events and existing conditions, communicate historical interpretations, or present proposed experiences and narratives. The class is defined by its auditory form rather than its documentary purpose, linguistic content, recording technology, or digital file format.</skos:scopeNote>
@@ -1036,10 +1117,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/BIMModel -->
+    <!-- https://w3id.org/ahkto/BIMModel -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/BIMModel">
+    <owl:Class rdf:about="https://w3id.org/ahkto/BIMModel">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">BIM Model</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable digital building information resources that organize architectural and construction-related information through structured representations of buildings, their components, attributes, and relationships. BIM models may integrate geometric representations with semantic descriptions, material information, spatial organization, and other building-related data. They may describe existing buildings, proposed designs, historical reconstructions, or conservation interventions. The class includes Heritage Building Information Models (HBIM) and is independent of a particular authoring application, exchange format, or geometric representation method. Unlike a purely geometric model, a BIM model provides an explicit information structure for representing building elements and their associated properties and relationships.</skos:scopeNote>
@@ -1047,10 +1128,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Building -->
+    <!-- https://w3id.org/ahkto/Building -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Building">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Building">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
         <rdfs:label xml:lang="en">Building</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises physically constructed buildings that form identifiable architectural wholes, consisting of interconnected architectural elements and enclosing or organising spaces. A building may contain multiple storeys and architectural spaces and retains its identity despite changes in function or internal spatial organisation.</skos:scopeNote>
@@ -1059,10 +1140,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/BuildingType -->
+    <!-- https://w3id.org/ahkto/BuildingType -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/BuildingType">
+    <owl:Class rdf:about="https://w3id.org/ahkto/BuildingType">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Building Type</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises controlled concepts used to classify buildings according to their intended function, historical or current use, or architectural organization. Instances of this class may describe functional or typological categories, and a building may be assigned multiple types or different classifications over time as its use or interpretation changes.</skos:scopeNote>
@@ -1070,10 +1151,34 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ClassicalOrder -->
+    <!-- https://w3id.org/ahkto/Chapel -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ClassicalOrder">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Chapel">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Chapel</rdfs:label>
+        <skos:scopeNote xml:lang="en">An architectural space used for Christian worship or devotion within or attached to a larger building, often associated with an altar. This class represents the chapel space; a freestanding chapel considered as a physical building is represented as ahkto:Building.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300004590"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Choir -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Choir">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Choir</rdfs:label>
+        <skos:scopeNote xml:lang="en">An architectural space in a church reserved for choristers, commonly situated between the nave and the sanctuary. It denotes the space occupied by the choir rather than the singers or the choir stalls.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300104479"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/ClassicalOrder -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/ClassicalOrder">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Classical Order</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises controlled concepts representing classical architectural orders used to classify architectural elements according to their formal and stylistic characteristics. The five orders considered are Doric, Ionic, Corinthian, Tuscan, and Composite. These concepts are identified using Getty Art &amp; Architecture Thesaurus (AAT) URIs.</skos:scopeNote>
@@ -1082,11 +1187,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Column -->
+    <!-- https://w3id.org/ahkto/Column -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Column">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Column">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Column</rdfs:label>
         <skos:scopeNote xml:lang="en">An upright architectural member with a shaft, used to carry a load or to express support. The shaft, capital and any base may be identified individually.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001571"/>
@@ -1094,11 +1199,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ColumnBase -->
+    <!-- https://w3id.org/ahkto/ColumnBase -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ColumnBase">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/ColumnBase">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Column Base</rdfs:label>
         <skos:scopeNote xml:lang="en">The lower member on which a column shaft stands. Plinths and mouldings may be recorded as parts where survey resolution permits.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300233843"/>
@@ -1106,11 +1211,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ColumnCapital -->
+    <!-- https://w3id.org/ahkto/ColumnCapital -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ColumnCapital">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/ColumnCapital">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Column Capital</rdfs:label>
         <skos:scopeNote xml:lang="en">The upper member of a column, at the transition from shaft to the element above. The capital may provide evidence for assigning a classical order.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001662"/>
@@ -1118,11 +1223,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ColumnShaft -->
+    <!-- https://w3id.org/ahkto/ColumnShaft -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ColumnShaft">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/ColumnShaft">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Column Shaft</rdfs:label>
         <skos:scopeNote xml:lang="en">The main upright body of a column between its foot and capital. A shaft can consist of several drums while remaining one architectural element.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001754"/>
@@ -1130,10 +1235,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ComponentID -->
+    <!-- https://w3id.org/ahkto/ComponentID -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ComponentID">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ComponentID">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E42_Identifier"/>
         <rdfs:label xml:lang="en">Component ID</rdfs:label>
         <skos:scopeNote xml:lang="en">An identifier assigned to distinguish a particular architectural entity within a survey, inventory or information system. The same component may carry identifiers from more than one scheme.</skos:scopeNote>
@@ -1141,10 +1246,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ConstructionTechnique -->
+    <!-- https://w3id.org/ahkto/ConstructionTechnique -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ConstructionTechnique">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ConstructionTechnique">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Construction Technique</rdfs:label>
         <skos:scopeNote xml:lang="en">A controlled concept denoting a method of assembling, shaping or applying building fabric. The same technique can classify work undertaken at different dates.</skos:scopeNote>
@@ -1153,10 +1258,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/ConstructionalLayer -->
+    <!-- https://w3id.org/ahkto/ConstructionalLayer -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/ConstructionalLayer">
+    <owl:Class rdf:about="https://w3id.org/ahkto/ConstructionalLayer">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
         <rdfs:label xml:lang="en">Constructional Layer</rdfs:label>
         <skos:scopeNote xml:lang="en">A physically identifiable layer of an architectural element, distinguished by its material composition, constructional function, or position within a layered assembly. It may constitute a structural, protective, or finishing layer and can be identified as a distinct physical part regardless of whether it was formed through a single or multiple construction activities.</skos:scopeNote>
@@ -1164,11 +1269,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Cornice -->
+    <!-- https://w3id.org/ahkto/Cornice -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Cornice">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Cornice">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Cornice</rdfs:label>
         <skos:scopeNote xml:lang="en">A projecting horizontal member that crowns an entablature or terminates a wall. The projection may also throw rainwater clear of the surface below.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001788"/>
@@ -1176,10 +1281,22 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit -->
+    <!-- https://w3id.org/ahkto/Crypt -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Crypt">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Crypt</rdfs:label>
+        <skos:scopeNote xml:lang="en">An architectural space situated wholly or partly below the principal level of a church or other religious building, often used for burial, relics or worship. Its underground position does not by itself make it a storey.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300004618"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/DiscreteBuildingUnit -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/DiscreteBuildingUnit">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing"/>
         <rdfs:label xml:lang="en">Discrete Building Unit</rdfs:label>
         <skos:scopeNote xml:lang="en">An individually distinguishable piece of building fabric used in construction or assembly. Its physical boundaries allow the same piece to be followed through reuse or displacement.</skos:scopeNote>
@@ -1187,11 +1304,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Dome -->
+    <!-- https://w3id.org/ahkto/Dome -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Dome">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Dome">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Dome</rdfs:label>
         <skos:scopeNote xml:lang="en">A curved covering rising above a space around a central area or axis. This class identifies the physical covering, including domes formed by several shells.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001280"/>
@@ -1199,10 +1316,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/DomeType -->
+    <!-- https://w3id.org/ahkto/DomeType -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/DomeType">
+    <owl:Class rdf:about="https://w3id.org/ahkto/DomeType">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Dome Type</rdfs:label>
         <skos:scopeNote xml:lang="en">A controlled concept used to classify domes by form or construction. The classification can describe a shell arrangement independently of its material.</skos:scopeNote>
@@ -1210,10 +1327,22 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Drawing -->
+    <!-- https://w3id.org/ahkto/Door -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Drawing">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Door">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:label xml:lang="en">Door</rdfs:label>
+        <skos:scopeNote xml:lang="en">A physical closure element fitted to an entrance or passage opening, consisting of one or more leaves and, where recorded as a unit, its associated frame and fittings. The class identifies the constructed element rather than the void of the doorway or the larger portal composition.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002803"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Drawing -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Drawing">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">Drawing</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable graphical information resources that represent architectural forms, spatial configurations, dimensions, construction details, or design concepts through lines, symbols, annotations, and other graphic conventions. It includes manually produced and computer-aided drawings, such as architectural plans, elevations, sections, measured survey drawings, technical drawings, and reconstruction drawings. Drawings may document existing or historical conditions, communicate design proposals, or express hypothetical interpretations of architectural structures. The class concerns the informational content of drawings, independently of their production technique, physical support, or digital format. Two-dimensional CAD drawings are included, whereas three-dimensional geometric models are represented separately.</skos:scopeNote>
@@ -1224,11 +1353,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/EngagedColumn -->
+    <!-- https://w3id.org/ahkto/EngagedColumn -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/EngagedColumn">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/EngagedColumn">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Engaged Column</rdfs:label>
         <skos:scopeNote xml:lang="en">A column whose shaft projects from and is partly embedded in a wall or pier. Its exposed shaft retains the profile of a column.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001638"/>
@@ -1236,11 +1365,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Entablature -->
+    <!-- https://w3id.org/ahkto/Entablature -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Entablature">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Entablature">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Entablature</rdfs:label>
         <skos:scopeNote xml:lang="en">The horizontal superstructure of a classical order. Its architrave, frieze and cornice can be recorded individually even where they are cut from the same stone.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001770"/>
@@ -1248,11 +1377,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Facade -->
+    <!-- https://w3id.org/ahkto/Facade -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Facade">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalAssemblies"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Facade">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalAssemblies"/>
         <rdfs:label xml:lang="en">Facade</rdfs:label>
         <skos:scopeNote xml:lang="en">The exterior face of a building considered as a composed whole, including its openings, divisions and applied elements. Each elevation may be documented separately.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002526"/>
@@ -1260,22 +1389,22 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/FinalRender -->
+    <!-- https://w3id.org/ahkto/FinalRender -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/FinalRender">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/FinalRender">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ConstructionalLayer"/>
         <rdfs:label xml:lang="en">Final Render</rdfs:label>
         <skos:scopeNote xml:lang="en">The outer finishing coat of a render system. The surface may be worked or coloured, while the coat remains identifiable by its position and material extent.</skos:scopeNote>
     </owl:Class>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Frieze -->
+    <!-- https://w3id.org/ahkto/Frieze -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Frieze">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Frieze">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Frieze</rdfs:label>
         <skos:scopeNote xml:lang="en">The middle division of an entablature, between architrave and cornice. Surface carving may be recorded as a decorative feature of the frieze.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001816"/>
@@ -1283,10 +1412,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/GeometricModel -->
+    <!-- https://w3id.org/ahkto/GeometricModel -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/GeometricModel">
+    <owl:Class rdf:about="https://w3id.org/ahkto/GeometricModel">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">Geometric Model</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable digital information resources that represent the three-dimensional geometry of physical or conceptual objects through explicit or mathematically defined geometric structures. Such representations may include polygonal meshes, boundary representations, NURBS curves and surfaces, solid models, and parametric geometric models. Geometric models may describe surveyed architectural conditions, document historical configurations, support hypothetical reconstructions, or communicate design proposals. The class emphasizes geometric representation and does not require the explicit semantic classification of architectural components or the information structures characteristic of Building Information Modeling.</skos:scopeNote>
@@ -1294,11 +1423,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Keystone -->
+    <!-- https://w3id.org/ahkto/Keystone -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Keystone">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Keystone">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:label xml:lang="en">Keystone</rdfs:label>
         <skos:scopeNote xml:lang="en">The crown unit closing an arch or a corresponding convergence of vault members. Record its position in the arch separately from any carving on its exposed face.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001183"/>
@@ -1306,33 +1435,33 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/LevellingCoat -->
+    <!-- https://w3id.org/ahkto/LevellingCoat -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/LevellingCoat">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/LevellingCoat">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ConstructionalLayer"/>
         <rdfs:label xml:lang="en">Levelling Coat</rdfs:label>
         <skos:scopeNote xml:lang="en">A preparatory coat applied to fill irregularities and establish a plane for a later finish. Its position beneath that finish helps identify it in an exposed section.</skos:scopeNote>
     </owl:Class>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/MasonryLayer -->
+    <!-- https://w3id.org/ahkto/MasonryLayer -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/MasonryLayer">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ConstructionalLayer"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/MasonryLayer">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ConstructionalLayer"/>
         <rdfs:label xml:lang="en">Masonry Layer</rdfs:label>
         <skos:scopeNote xml:lang="en">A coherent thickness of masonry within a larger element, distinguished by its position or construction. A layer can include numerous stones or bricks and their joints.</skos:scopeNote>
     </owl:Class>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/MasonryUnit -->
+    <!-- https://w3id.org/ahkto/MasonryUnit -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/MasonryUnit">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/MasonryUnit">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:label xml:lang="en">Masonry Unit</rdfs:label>
         <skos:scopeNote xml:lang="en">An individual stone, brick or block laid as a constituent of masonry. A record identifies one unit even when many units share the same manufactured type.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300159910"/>
@@ -1340,10 +1469,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/MasonryUnitType -->
+    <!-- https://w3id.org/ahkto/MasonryUnitType -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/MasonryUnitType">
+    <owl:Class rdf:about="https://w3id.org/ahkto/MasonryUnitType">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Masonry Unit Type</rdfs:label>
         <skos:scopeNote xml:lang="en">A controlled concept for classifying individual masonry units by form, manufacture or constructional use.</skos:scopeNote>
@@ -1351,11 +1480,23 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Niche -->
+    <!-- https://w3id.org/ahkto/Nave -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Niche">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Nave">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Nave</rdfs:label>
+        <skos:scopeNote xml:lang="en">The principal longitudinal architectural space of a church, commonly accommodating the congregation and distinguished from adjacent aisles by arcades or colonnades. Its spatial extent is recorded separately from the physical elements that bound it.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300004627"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Niche -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Niche">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Niche</rdfs:label>
         <skos:scopeNote xml:lang="en">A recess formed in the face of a wall or another architectural element. Its back and sides define a distinct feature that may be recorded independently of any object displayed inside it.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002704"/>
@@ -1363,11 +1504,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Pediment -->
+    <!-- https://w3id.org/ahkto/Pediment -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Pediment">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Pediment">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Pediment</rdfs:label>
         <skos:scopeNote xml:lang="en">A crowning element in the form of a gable above a portico, doorway or window. A pediment can be triangular, curved or broken. It includes the framing cornices and the field they enclose.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002726"/>
@@ -1375,10 +1516,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Photograph -->
+    <!-- https://w3id.org/ahkto/Photograph -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Photograph">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Photograph">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">Photograph</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable information resources consisting of still photographic images produced through photographic processes, including analog and digital photography and the digitization of photographic originals. It includes historical photographs, contemporary survey photographs, detailed architectural photographs, and photographic documentation of construction and conservation activities. Photographs may depict existing architectural conditions, historical states, physical models, or proposed architectural designs. The class refers to photographic information content independently of its physical or digital carrier, file format, documentary function, or interpretation.</skos:scopeNote>
@@ -1387,11 +1528,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Pier -->
+    <!-- https://w3id.org/ahkto/Pier -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Pier">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Pier">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Pier</rdfs:label>
         <skos:scopeNote xml:lang="en">A substantial upright support that carries the loads of an arch, vault or beam down to its footing. Its cross-section may be compound or polygonal.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300000953"/>
@@ -1399,11 +1540,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Pilaster -->
+    <!-- https://w3id.org/ahkto/Pilaster -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Pilaster">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Pilaster">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Pilaster</rdfs:label>
         <skos:scopeNote xml:lang="en">A shallow rectangular upright projecting from a wall face, often articulated with a base and capital. Its visible form can express an order even where the wall carries the load.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002737"/>
@@ -1411,10 +1552,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/PointCloud -->
+    <!-- https://w3id.org/ahkto/PointCloud -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/PointCloud">
+    <owl:Class rdf:about="https://w3id.org/ahkto/PointCloud">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">Point Cloud</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable digital information resources representing three-dimensional spatial information through collections of discrete points defined by spatial coordinates and, where available, additional attributes such as color, intensity, or surface classification. Point clouds may be generated through terrestrial laser scanning, photogrammetry, or other spatial data acquisition and processing techniques. They may represent surveyed architectural conditions, reconstructed historical configurations, or digitally generated design geometries. The class is distinguished from surface-based or parametric geometric models by its point-based spatial representation and is independent of the file format or acquisition method.</skos:scopeNote>
@@ -1422,11 +1563,35 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Roof -->
+    <!-- https://w3id.org/ahkto/PortalAssembly -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Roof">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/PortalAssembly">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalAssemblies"/>
+        <rdfs:label xml:lang="en">PortalAssembly</rdfs:label>
+        <skos:scopeNote xml:lang="en">A physically identifiable composition of architectural elements framing and articulating an entrance. It may include jambs, columns or pilasters, an arch or lintel, an entablature, a pediment and an associated door. It denotes the assembled physical composition rather than the entrance opening or the door alone. Individual members can be related to the assembly through ahkto: has part.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300076641"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Presbytery -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Presbytery">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Presbytery</rdfs:label>
+        <skos:scopeNote xml:lang="en">An architectural space in a church reserved for the clergy in the area between the choir and the sanctuary. Its extent follows the documented liturgical and architectural arrangement and may differ between buildings or historical phases.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300005648"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Roof -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Roof">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Roof</rdfs:label>
         <skos:scopeNote xml:lang="en">The upper construction that shelters a building from the weather, including its supporting and covering members where these are documented together.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002098"/>
@@ -1434,11 +1599,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/RoofingTile -->
+    <!-- https://w3id.org/ahkto/RoofingTile -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/RoofingTile">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/RoofingTile">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:label xml:lang="en">Roofing Tile</rdfs:label>
         <skos:scopeNote xml:lang="en">An individual tile made to form part of an overlapping or interlocking roof covering. Its record may describe a unit in place or one recovered from the roof.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300010699"/>
@@ -1446,10 +1611,22 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/SculptureObject -->
+    <!-- https://w3id.org/ahkto/Sacristy -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/SculptureObject">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Sacristy">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Sacristy</rdfs:label>
+        <skos:scopeNote xml:lang="en">An architectural space associated with a church in which vestments, sacred vessels and other liturgical objects are kept and preparations for worship take place. It denotes the room or spatial region rather than its contents.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300004631"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/SculptureObject -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/SculptureObject">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"/>
         <rdfs:label xml:lang="en">Sculpture Object</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable, independently produced three-dimensional sculptural objects created through human activity, including statues, figurative sculptures, and ornamental sculptures. Such objects may exist independently or be incorporated into architectural elements as decorative components.</skos:scopeNote>
@@ -1458,11 +1635,11 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Serliana -->
+    <!-- https://w3id.org/ahkto/Serliana -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Serliana">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalAssemblies"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Serliana">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalAssemblies"/>
         <rdfs:label xml:lang="en">Serliana</rdfs:label>
         <skos:scopeNote xml:lang="en">A three-bay composition with an arched central opening and lower, flat-headed openings on either side. Record the complete composition at this level and its central arch as a component.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300311053"/>
@@ -1470,10 +1647,10 @@ Instances may remain physically integrated with the surrounding building fabric 
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Storey -->
+    <!-- https://w3id.org/ahkto/Storey -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Storey">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Storey">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
         <rdfs:label xml:lang="en">Storey</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable spatial regions corresponding to the vertical organization of a building into distinct levels. Instances of this class represent spatial subdivisions of a building generally associated with a particular elevation or range of elevations.
@@ -1486,10 +1663,10 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Text -->
+    <!-- https://w3id.org/ahkto/Text -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Text">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Text">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">Text</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable information resources whose content is primarily expressed through written language. It includes historical records, archival documents, correspondence, scholarly publications, survey reports, conservation reports, descriptive accounts, and textual interpretations relating to architectural heritage. Textual resources may record actual conditions and historical events, present research findings, describe proposed interventions, or communicate hypothetical interpretations. The class concerns linguistic information content independently of its physical or digital carrier, publication status, file format, or documentary purpose. Textual content embedded in photographs, drawings, or other resources does not necessarily require the entire resource to be classified as Text.</skos:scopeNote>
@@ -1497,22 +1674,34 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/TimberUnit -->
+    <!-- https://w3id.org/ahkto/TimberUnit -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/TimberUnit">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/TimberUnit">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:label xml:lang="en">Timber Unit</rdfs:label>
         <skos:scopeNote xml:lang="en">One piece of worked timber incorporated into a construction. Joint lines and the continuity of the timber distinguish it from adjacent pieces.</skos:scopeNote>
     </owl:Class>
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Vault -->
+    <!-- https://w3id.org/ahkto/Transept -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Vault">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Transept">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalSpace"/>
+        <rdfs:label xml:lang="en">Transept</rdfs:label>
+        <skos:scopeNote xml:lang="en">An architectural space forming a transverse arm of a cruciform church or other building. The north and south arms may be recorded individually, with their relationship to the crossing described according to the documented spatial boundaries.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300004645"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Vault -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Vault">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Vault</rdfs:label>
         <skos:scopeNote xml:lang="en">A curved overhead construction spanning a space and transferring its loads to supporting walls or piers. Its geometry and its constituent units can be recorded at different levels.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001324"/>
@@ -1520,10 +1709,10 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/VaultType -->
+    <!-- https://w3id.org/ahkto/VaultType -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/VaultType">
+    <owl:Class rdf:about="https://w3id.org/ahkto/VaultType">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E55_Type"/>
         <rdfs:label xml:lang="en">Vault Type</rdfs:label>
         <skos:scopeNote xml:lang="en">A controlled concept used to classify vaults by their geometry or structural arrangement.</skos:scopeNote>
@@ -1531,10 +1720,10 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Video -->
+    <!-- https://w3id.org/ahkto/Video -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Video">
+    <owl:Class rdf:about="https://w3id.org/ahkto/Video">
         <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
         <rdfs:label xml:lang="en">Video</rdfs:label>
         <skos:scopeNote xml:lang="en">This class comprises identifiable information resources consisting of sequences of visual images intended to represent motion or changes over time, with or without accompanying sound. It includes audiovisual documentation, historical footage, survey recordings, animations, and digital presentations related to architectural heritage. Video resources may represent existing buildings, construction or conservation activities, historical transformations, proposed designs, or hypothetical reconstructions. The class is independent of the recording device, production technique, file format, and factual status of the represented content.</skos:scopeNote>
@@ -1542,11 +1731,11 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Voussoir -->
+    <!-- https://w3id.org/ahkto/Voussoir -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Voussoir">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/DiscreteBuildingUnit"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Voussoir">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/DiscreteBuildingUnit"/>
         <rdfs:label xml:lang="en">Voussoir</rdfs:label>
         <skos:scopeNote xml:lang="en">An individual wedge-shaped unit in the curved ring of an arch or vault. Its radial joints help identify it within the assembled fabric.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300001177"/>
@@ -1554,14 +1743,26 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/Wall -->
+    <!-- https://w3id.org/ahkto/Wall -->
 
 
-    <owl:Class rdf:about="https://wanqin-liu.github.io/ahkto/Wall">
-        <rdfs:subClassOf rdf:resource="https://wanqin-liu.github.io/ahkto/ArchitecturalElement"/>
+    <owl:Class rdf:about="https://w3id.org/ahkto/Wall">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
         <rdfs:label xml:lang="en">Wall</rdfs:label>
         <skos:scopeNote xml:lang="en">A substantially vertical construction that encloses or divides space. Its thickness may include several leaves, a core and finishes, each of which can be recorded separately.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002469"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ahkto/Window -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ahkto/Window">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ahkto/ArchitecturalElement"/>
+        <rdfs:label xml:lang="en">Window</rdfs:label>
+        <skos:scopeNote xml:lang="en">A physical architectural element fitted to an opening to admit light and, where operable, ventilation. It may comprise a frame, glazing, sashes and associated fittings, recorded as a single identifiable unit. The class denotes the constructed window element rather than the opening alone.</skos:scopeNote>
+        <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300002944"/>
     </owl:Class>
     
 
@@ -1578,11 +1779,11 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/CompositeOrder -->
+    <!-- https://w3id.org/ahkto/CompositeOrder -->
 
 
-    <owl:NamedIndividual rdf:about="https://wanqin-liu.github.io/ahkto/CompositeOrder">
-        <rdf:type rdf:resource="https://wanqin-liu.github.io/ahkto/ClassicalOrder"/>
+    <owl:NamedIndividual rdf:about="https://w3id.org/ahkto/CompositeOrder">
+        <rdf:type rdf:resource="https://w3id.org/ahkto/ClassicalOrder"/>
         <rdfs:label xml:lang="en">Composite order</rdfs:label>
         <skos:scopeNote xml:lang="en">A classical-order concept used to classify elements whose capitals combine Corinthian foliage with Ionic volutes.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300067415"/>
@@ -1590,11 +1791,11 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/CorinthianOrder -->
+    <!-- https://w3id.org/ahkto/CorinthianOrder -->
 
 
-    <owl:NamedIndividual rdf:about="https://wanqin-liu.github.io/ahkto/CorinthianOrder">
-        <rdf:type rdf:resource="https://wanqin-liu.github.io/ahkto/ClassicalOrder"/>
+    <owl:NamedIndividual rdf:about="https://w3id.org/ahkto/CorinthianOrder">
+        <rdf:type rdf:resource="https://w3id.org/ahkto/ClassicalOrder"/>
         <rdfs:label xml:lang="en">Corinthian order</rdfs:label>
         <skos:scopeNote xml:lang="en">A classical-order concept used to classify elements with bell-shaped capitals ornamented with foliage, commonly acanthus, and spiral forms.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300067417"/>
@@ -1602,11 +1803,11 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/DoricOrder -->
+    <!-- https://w3id.org/ahkto/DoricOrder -->
 
 
-    <owl:NamedIndividual rdf:about="https://wanqin-liu.github.io/ahkto/DoricOrder">
-        <rdf:type rdf:resource="https://wanqin-liu.github.io/ahkto/ClassicalOrder"/>
+    <owl:NamedIndividual rdf:about="https://w3id.org/ahkto/DoricOrder">
+        <rdf:type rdf:resource="https://w3id.org/ahkto/ClassicalOrder"/>
         <rdfs:label xml:lang="en">Doric order</rdfs:label>
         <skos:scopeNote xml:lang="en">A classical-order concept used to classify elements with simple capitals and a triglyph-and-metope frieze; Greek Doric columns generally lack bases.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300067406"/>
@@ -1614,11 +1815,11 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/IonicOrder -->
+    <!-- https://w3id.org/ahkto/IonicOrder -->
 
 
-    <owl:NamedIndividual rdf:about="https://wanqin-liu.github.io/ahkto/IonicOrder">
-        <rdf:type rdf:resource="https://wanqin-liu.github.io/ahkto/ClassicalOrder"/>
+    <owl:NamedIndividual rdf:about="https://w3id.org/ahkto/IonicOrder">
+        <rdf:type rdf:resource="https://w3id.org/ahkto/ClassicalOrder"/>
         <rdfs:label xml:lang="en">Ionic order</rdfs:label>
         <skos:scopeNote xml:lang="en">A classical-order concept used to classify elements with volute capitals, moulded decoration and columns supported on bases.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300067423"/>
@@ -1626,11 +1827,11 @@ Instances of this class represent spatial regions rather than physical construct
     
 
 
-    <!-- https://wanqin-liu.github.io/ahkto/TuscanOrder -->
+    <!-- https://w3id.org/ahkto/TuscanOrder -->
 
 
-    <owl:NamedIndividual rdf:about="https://wanqin-liu.github.io/ahkto/TuscanOrder">
-        <rdf:type rdf:resource="https://wanqin-liu.github.io/ahkto/ClassicalOrder"/>
+    <owl:NamedIndividual rdf:about="https://w3id.org/ahkto/TuscanOrder">
+        <rdf:type rdf:resource="https://w3id.org/ahkto/ClassicalOrder"/>
         <rdfs:label xml:lang="en">Tuscan order</rdfs:label>
         <skos:scopeNote xml:lang="en">A classical-order concept used to classify elements with smooth columns, torus bases, simple cushion capitals and undecorated friezes.</skos:scopeNote>
         <hasAATReference rdf:resource="http://vocab.getty.edu/aat/300067420"/>
