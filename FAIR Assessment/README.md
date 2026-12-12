@@ -5,7 +5,7 @@ The FAIRness of the Architectural Heritage Knowledge and Topology Ontology (AHKT
 ## Assessment Results
 
 - **Ontology version:** 1.0.0
-- **Assessment date:** 2026-12-10
+- **Assessment date:** 2026-12-12
 - **Ontology URI:** https://w3id.org/ahkto/
 - **Assessment method:** URI-based assessment
 
@@ -21,7 +21,7 @@ The remaining limitations concern public registry inclusion and two detailed met
 
 ## Assessment Report
 
-[Download the complete FOOPS! assessment report (PDF)](./AHKTO_v1.0.0_FOOPS_2026-12-10.pdf)
+[Download the complete FOOPS! assessment report (PDF)](./AHKTO_v1.0.0_FOOPS_2026-12-12.pdf)
 
 ## Reference
 
