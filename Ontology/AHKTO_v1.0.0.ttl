@@ -1,0 +1,1286 @@
+@prefix : <https://w3id.org/ahkto/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ahkto: <https://w3id.org/ahkto/> .
+@prefix terms: <http://purl.org/dc/terms/> .
+@base <https://w3id.org/ahkto/> .
+
+<https://w3id.org/ahkto/> rdf:type owl:Ontology ;
+                           owl:versionIRI <https://w3id.org/ahkto/1.0.0> ;
+                           owl:imports <http://www.cidoc-crm.org/cidoc-crm/owl/7.1.3/> ;
+                           terms:abstract "The Architectural Heritage Knowledge and Topology Ontology (AHKTO) is an OWL ontology designed for multi-granular, component-oriented knowledge representation of historic buildings. It represents physical and spatial entities across different levels of semantic granularity, distinguishing taxonomic, mereological, and topological relationships. By aligning with CIDOC CRM and referencing Getty AAT concepts, AHKTO provides an extensible and reusable semantic framework for architectural heritage documentation, knowledge integration, cross-granularity querying, and component-oriented multimodal information retrieval."@en ;
+                           terms:bibliographicCitation "Liu, W., Banfi, F., & Landi, A. G. (2026). Architectural Heritage Knowledge and Topology Ontology (AHKTO) (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25019302" ;
+                           terms:contributor """Fabrizio Banfi (fabrizio.banfi@polimi.it);
+Angelo Giuseppe Landi (angelogiuseppe.landi@polimi.it)""" ;
+                           terms:created "2026-11" ;
+                           terms:creator "Wanqin Liu (wanqin.liu@polimi.it)" ;
+                           terms:description "The Architectural Heritage Knowledge and Topology Ontology (AHKTO) is an OWL ontology designed for the component-oriented representation of architectural heritage across multiple levels of semantic granularity. It formalises taxonomic, mereological and topological relationships among architectural entities, supporting heritage documentation, knowledge integration, semantic interoperability and multimodal information retrieval."@en ;
+                           terms:issued "2026-12-12" ;
+                           terms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                           terms:modified "2026-12-12" ;
+                           terms:publisher <https://orcid.org/0009-0002-5045-5874> ;
+                           terms:title "Architectural Heritage Knowledge and Topology Ontology (AHKTO)"@en ;
+                           <http://purl.org/ontology/bibo/doi> "https://doi.org/10.5281/zenodo.25019302" ;
+                           <http://purl.org/ontology/bibo/status> <http://purl.org/ontology/bibo/status/published> ;
+                           <http://purl.org/vocab/vann/preferredNamespacePrefix> "ahkto" ;
+                           <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/ahkto/" ;
+                           rdfs:seeAlso <https://github.com/wanqin-liu/ahkto> ;
+                           owl:versionInfo "1.0.0" ;
+                           <https://w3id.org/widoco/vocab#introduction> """Architectural heritage is characterised by complex spatial configurations, constructional compositions, and historical stratification. Its documentation generates heterogeneous information describing architectural entities at different levels of semantic granularity. Existing ontologies provide important foundations for heritage knowledge integration and building topology, but offer limited support for systematically representing architectural entities and their interrelationships across granularities.
+
+The Architectural Heritage Knowledge and Topology Ontology (AHKTO) addresses this gap through a multi-granular, component-oriented approach, in which physical and spatial entities serve as semantic anchors for organising, integrating, and retrieving heterogeneous information. It distinguishes taxonomic, mereological, and topological relationships to support classification, flexible decomposition, and interconnection. Through formal alignment with CIDOC CRM and references to Getty AAT concepts, AHKTO aims to provide an extensible, interoperable, and reusable semantic foundation for architectural heritage documentation and Semantic Web applications."""@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/abstract
+terms:abstract rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/bibliographicCitation
+terms:bibliographicCitation rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/contributor
+terms:contributor rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+terms:created rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+terms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+terms:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/issued
+terms:issued rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+terms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+terms:modified rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/publisher
+terms:publisher rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+terms:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/ontology/bibo/doi
+<http://purl.org/ontology/bibo/doi> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/ontology/bibo/status
+<http://purl.org/ontology/bibo/status> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+skos:definition rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/ahkto/hasAATReference
+ahkto:hasAATReference rdf:type owl:AnnotationProperty ;
+                      skos:definition "Associates an ontology class with a corresponding concept in the Getty Art & Architecture Thesaurus (AAT) as a terminological reference. This annotation supports terminology reuse and traceability without asserting semantic equivalence or a formal class-level mapping."@en .
+
+
+###  https://w3id.org/widoco/vocab#introduction
+<https://w3id.org/widoco/vocab#introduction> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/ahkto/adjacentTo
+ahkto:adjacentTo rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf crm:P122_borders_with ;
+                 rdf:type owl:SymmetricProperty ;
+                 rdfs:domain ahkto:ArchitecturalSpace ;
+                 rdfs:range ahkto:ArchitecturalSpace ;
+                 rdfs:label "is adjacent to"@en ;
+                 skos:definition "Relates two distinct spaces that meet at a common boundary. The relation reads in either direction and does not require a doorway between the spaces."@en .
+
+
+###  https://w3id.org/ahkto/bounds
+ahkto:bounds rdf:type owl:ObjectProperty ;
+             owl:inverseOf ahkto:isBoundedBy ;
+             rdfs:domain ahkto:ArchitecturalElement ;
+             rdfs:range ahkto:ArchitecturalSpace ;
+             rdfs:label "bounds"@en ;
+             skos:definition "Relates an architectural element to a space whose boundary it defines in whole or in part."@en .
+
+
+###  https://w3id.org/ahkto/containsArchitecturalSpace
+ahkto:containsArchitecturalSpace rdf:type owl:ObjectProperty ;
+                                 rdfs:subPropertyOf crm:P89i_contains ;
+                                 owl:inverseOf ahkto:isContainedAsAnArchitecturalSpaceIn ;
+                                 rdfs:domain [ rdf:type owl:Class ;
+                                               owl:unionOf ( ahkto:ArchitecturalSpace
+                                                             ahkto:Storey
+                                                           )
+                                             ] ;
+                                 rdfs:range ahkto:ArchitecturalSpace ;
+                                 rdfs:label "contains architectural space"@en ;
+                                 skos:definition "Relates a storey or an architectural space to an architectural space whose entire spatial extent lies within it. The domain is the union of ahkto:Storey and ahkto:ArchitecturalSpace; a containing entity need not be an instance of both classes. This property supports nested spatial organisation and does not express physical part-whole composition. Partial overlap alone is represented by ahkto: intersects with."@en .
+
+
+###  https://w3id.org/ahkto/containsElement
+ahkto:containsElement rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf crm:P53i_is_former_or_current_location_of ;
+                      owl:inverseOf ahkto:isContainedAsAnElementIn ;
+                      rdfs:domain ahkto:ArchitecturalSpace ;
+                      rdfs:range ahkto:ArchitecturalElement ;
+                      rdfs:label "contains element"@en ;
+                      skos:definition "Records an architectural element located within the space. Boundary elements are documented with is bounded by when that is the observed relationship."@en .
+
+
+###  https://w3id.org/ahkto/containsSculpture
+ahkto:containsSculpture rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf crm:P53i_is_former_or_current_location_of ;
+                        owl:inverseOf ahkto:isContainedAsASculptureIn ;
+                        rdfs:domain ahkto:ArchitecturalSpace ;
+                        rdfs:range ahkto:SculptureObject ;
+                        rdfs:label "contains sculpture"@en ;
+                        skos:definition "Records the location of a sculptural object in a space. It applies to both freestanding and installed objects."@en .
+
+
+###  https://w3id.org/ahkto/hasArchType
+ahkto:hasArchType rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf crm:P2_has_type ;
+                  owl:inverseOf ahkto:isArchTypeOf ;
+                  rdfs:domain ahkto:Arch ;
+                  rdfs:range ahkto:ArchType ;
+                  rdfs:label "has arch type"@en ;
+                  skos:definition "Assigns a form or construction category to an individual arch."@en .
+
+
+###  https://w3id.org/ahkto/hasArchitecturalDecorationType
+ahkto:hasArchitecturalDecorationType rdf:type owl:ObjectProperty ;
+                                     rdfs:subPropertyOf crm:P2_has_type ;
+                                     owl:inverseOf ahkto:isArchitecturalDecorationTypeOf ;
+                                     rdfs:domain ahkto:ArchitecturalDecorativeFeature ;
+                                     rdfs:range ahkto:ArchitecturalDecorationType ;
+                                     rdfs:label "has architectural decoration type"@en ;
+                                     skos:definition "Classifies a decorative feature by a recorded aspect of its medium, form or motif."@en .
+
+
+###  https://w3id.org/ahkto/hasArchitecturalSpace
+ahkto:hasArchitecturalSpace rdf:type owl:ObjectProperty ;
+                            rdfs:subPropertyOf crm:P59_has_section ;
+                            owl:inverseOf ahkto:isArchitecturalSpaceOf ;
+                            rdfs:domain ahkto:Building ;
+                            rdfs:range ahkto:ArchitecturalSpace ;
+                            rdfs:label "has architectural space"@en ;
+                            skos:definition "Relates a building to an identifiable architectural space belonging to it. This relation can describe a space extending across several storeys."@en .
+
+
+###  https://w3id.org/ahkto/hasArchitecturalStratigraphicUnit
+ahkto:hasArchitecturalStratigraphicUnit rdf:type owl:ObjectProperty ;
+                                        rdfs:subPropertyOf crm:P46_is_composed_of ;
+                                        owl:inverseOf ahkto:isArchitecturalStratigraphicUnitOf ;
+                                        rdfs:domain ahkto:ArchitecturalElement ;
+                                        rdfs:range ahkto:ArchitecturalStratigraphicUnit ;
+                                        rdfs:label "has architectural stratigraphic unit"@en ;
+                                        skos:definition "Relates an element to a recognisable portion of its fabric interpreted as evidence of construction, repair or alteration."@en .
+
+
+###  https://w3id.org/ahkto/hasArchitecturalStyle
+ahkto:hasArchitecturalStyle rdf:type owl:ObjectProperty ;
+                            rdfs:subPropertyOf crm:P2_has_type ;
+                            owl:inverseOf ahkto:isArchitecturalStyleOf ;
+                            rdfs:domain [ rdf:type owl:Class ;
+                                          owl:unionOf ( ahkto:ArchitecturalElement
+                                                        ahkto:Building
+                                                      )
+                                        ] ;
+                            rdfs:range ahkto:ArchitecturalStyle ;
+                            rdfs:label "has architectural style"@en ;
+                            skos:definition "This property relates a building or an architectural element to an architectural style that characterises its formal composition, design principles, or decorative expression. Different architectural styles may be associated with the same building or element, reflecting stylistic variations, historical alterations, or later interventions. The assignment represents a stylistic classification and does not necessarily indicate the date of construction.."@en .
+
+
+###  https://w3id.org/ahkto/hasBuildingType
+ahkto:hasBuildingType rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf crm:P2_has_type ;
+                      owl:inverseOf ahkto:isBuildingTypeOf ;
+                      rdfs:domain ahkto:Building ;
+                      rdfs:range ahkto:BuildingType ;
+                      rdfs:label "has building type"@en ;
+                      skos:definition "Classifies a building according to its use, function or architectural organisation."@en .
+
+
+###  https://w3id.org/ahkto/hasClassicalOrder
+ahkto:hasClassicalOrder rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf crm:P2_has_type ;
+                        owl:inverseOf ahkto:isClassicalOrderOf ;
+                        rdfs:domain ahkto:ArchitecturalElement ;
+                        rdfs:range ahkto:ClassicalOrder ;
+                        rdfs:label "has classical order"@en ;
+                        skos:definition "This property relates an architectural element to a classical architectural order identified through its formal characteristics, proportions, and decorative details. It supports the classification of elements associated with the Doric, Ionic, Corinthian, Tuscan, or Composite orders, including columns, pilasters, capitals, and entablatures. The assignment reflects the architectural characteristics of the element and does not necessarily imply that it belongs to a complete classical order system."@en .
+
+
+###  https://w3id.org/ahkto/hasComponentID
+ahkto:hasComponentID rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf crm:P1_is_identified_by ;
+                     owl:inverseOf ahkto:isComponentIDOf ;
+                     rdfs:domain [ rdf:type owl:Class ;
+                                   owl:unionOf ( crm:E24_Physical_Human-Made_Thing
+                                                 crm:E53_Place
+                                               )
+                                 ] ;
+                     rdfs:range ahkto:ComponentID ;
+                     rdfs:label "has component id"@en ;
+                     skos:definition "Associates an instance of E24 Physical Human-Made Thing or E53 Place with a component identifier assigned within a particular recording system. In AHKTO this covers physical architectural entities and spatial entities; the domain is the union of the two CRM classes."@en .
+
+
+###  https://w3id.org/ahkto/hasConstructionTechnique
+ahkto:hasConstructionTechnique rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf crm:P2_has_type ;
+                               owl:inverseOf ahkto:isConstructionTechniqueOf ;
+                               rdfs:domain [ rdf:type owl:Class ;
+                                             owl:unionOf ( ahkto:ArchitecturalElement
+                                                           ahkto:ArchitecturalStratigraphicUnit
+                                                           ahkto:Building
+                                                           ahkto:ConstructionalLayer
+                                                           ahkto:DiscreteBuildingUnit
+                                                         )
+                                           ] ;
+                               rdfs:range ahkto:ConstructionTechnique ;
+                               rdfs:label "has construction technique"@en ;
+                               skos:definition "Records a construction technique used to form or assemble a building, architectural element, architectural stratigraphic unit, constructional layer or discrete building unit."@en .
+
+
+###  https://w3id.org/ahkto/hasConstructionalLayer
+ahkto:hasConstructionalLayer rdf:type owl:ObjectProperty ;
+                             rdfs:subPropertyOf crm:P46_is_composed_of ;
+                             owl:inverseOf ahkto:isConstructionalLayerOf ;
+                             rdfs:domain [ rdf:type owl:Class ;
+                                           owl:unionOf ( ahkto:ArchitecturalElement
+                                                         ahkto:ArchitecturalStratigraphicUnit
+                                                       )
+                                         ] ;
+                             rdfs:range ahkto:ConstructionalLayer ;
+                             rdfs:label "has constructional layer"@en ;
+                             skos:definition "Identifies a material layer within an element or a stratigraphic unit. Use evidence of position, fabric or function to distinguish the layer."@en .
+
+
+###  https://w3id.org/ahkto/hasDecorativeFeature
+ahkto:hasDecorativeFeature rdf:type owl:ObjectProperty ;
+                           rdfs:subPropertyOf crm:P46_is_composed_of ;
+                           owl:inverseOf ahkto:isDecorativeFeatureOf ;
+                           rdfs:domain ahkto:ArchitecturalElement ;
+                           rdfs:range ahkto:ArchitecturalDecorativeFeature ;
+                           rdfs:label "has decorative feature"@en ;
+                           skos:definition "Identifies decoration executed on or in the material of an element and dependent on that support."@en .
+
+
+###  https://w3id.org/ahkto/hasDiscreteBuildingUnit
+ahkto:hasDiscreteBuildingUnit rdf:type owl:ObjectProperty ;
+                              rdfs:subPropertyOf crm:P46_is_composed_of ;
+                              owl:inverseOf ahkto:isDiscreteBuildingUnitOf ;
+                              rdfs:domain [ rdf:type owl:Class ;
+                                            owl:unionOf ( ahkto:ArchitecturalElement
+                                                          ahkto:ArchitecturalStratigraphicUnit
+                                                          ahkto:ConstructionalLayer
+                                                        )
+                                          ] ;
+                              rdfs:range ahkto:DiscreteBuildingUnit ;
+                              rdfs:label "has discrete building unit"@en ;
+                              skos:definition "Identifies an individual piece of construction fabric within any of the three stated domains. Multiple descriptions may refer to the same physical unit."@en .
+
+
+###  https://w3id.org/ahkto/hasDomeType
+ahkto:hasDomeType rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf crm:P2_has_type ;
+                  owl:inverseOf ahkto:isDomeTypeOf ;
+                  rdfs:domain ahkto:Dome ;
+                  rdfs:range ahkto:DomeType ;
+                  rdfs:label "has dome type"@en ;
+                  skos:definition "Assigns a form or construction category to an individual dome."@en .
+
+
+###  https://w3id.org/ahkto/hasElement
+ahkto:hasElement rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf crm:P46_is_composed_of ;
+                 owl:inverseOf ahkto:isElementOf ;
+                 rdfs:domain ahkto:Building ;
+                 rdfs:range ahkto:ArchitecturalElement ;
+                 rdfs:label "has element"@en ;
+                 skos:definition "Relates a building to a physical element of its fabric. Record the host building even when the element also bounds two spaces."@en .
+
+
+###  https://w3id.org/ahkto/hasInformationResource
+ahkto:hasInformationResource rdf:type owl:ObjectProperty ;
+                             rdfs:subPropertyOf crm:P67i_is_referred_to_by ;
+                             owl:inverseOf ahkto:isInformationResourceOf ;
+                             rdfs:domain [ rdf:type owl:Class ;
+                                           owl:unionOf ( crm:E24_Physical_Human-Made_Thing
+                                                         crm:E53_Place
+                                                       )
+                                         ] ;
+                             rdfs:range crm:E73_Information_Object ;
+                             rdfs:label "has information resource"@en ;
+                             skos:definition """This property associates an identifiable physical human-made thing or place with an information resource that refers to, describes, documents, depicts, or otherwise provides information concerning it.
+
+The property supports the association of architectural heritage and its constituent components or spatial locations with heterogeneous information resources, including textual documents, photographs, drawings, audio recordings, videos, point clouds, geometric models, and building information models.
+
+The association is independent of the information resource's medium, format, production technique, temporal coverage, or documentary purpose. Information resources may concern existing conditions, historical configurations, conservation activities, proposed designs, or hypothetical reconstructions.
+
+This property establishes a general semantic association between a physical human-made thing or place and an information resource. It does not imply that the information resource provides an accurate representation of the current physical state of the referenced subject, nor does it establish the historical validity of the information it contains. More specific relationships may be expressed through additional properties where necessary."""@en .
+
+
+###  https://w3id.org/ahkto/hasMasonryUnitType
+ahkto:hasMasonryUnitType rdf:type owl:ObjectProperty ;
+                         rdfs:subPropertyOf crm:P2_has_type ;
+                         owl:inverseOf ahkto:isMasonryUnitTypeOf ;
+                         rdfs:domain ahkto:MasonryUnit ;
+                         rdfs:range ahkto:MasonryUnitType ;
+                         rdfs:label "has masonry unit type"@en ;
+                         skos:definition "Classifies an individual masonry unit by its manufacture, form or constructional use."@en .
+
+
+###  https://w3id.org/ahkto/hasPart
+ahkto:hasPart rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf crm:P46_is_composed_of ;
+              owl:inverseOf ahkto:isPartOf ;
+              rdfs:domain ahkto:ArchitecturalElement ;
+              rdfs:range [ rdf:type owl:Class ;
+                           owl:unionOf ( ahkto:ArchitecturalElement
+                                         ahkto:SculptureObject
+                                       )
+                         ] ;
+              rdfs:label "has part"@en ;
+              skos:definition "Relates an element to a constituent element or an incorporated sculpture. Installation as part of the host distinguishes this relation from the presence of an object in the same room."@en .
+
+
+###  https://w3id.org/ahkto/hasStorey
+ahkto:hasStorey rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf crm:P59_has_section ;
+                owl:inverseOf ahkto:isStoreyOf ;
+                rdfs:domain ahkto:Building ;
+                rdfs:range ahkto:Storey ;
+                rdfs:label "has storey"@en ;
+                skos:definition "Identifies a level within the vertical organisation of a building."@en .
+
+
+###  https://w3id.org/ahkto/hasVaultType
+ahkto:hasVaultType rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf crm:P2_has_type ;
+                   owl:inverseOf ahkto:isVaultTypeOf ;
+                   rdfs:domain ahkto:Vault ;
+                   rdfs:range ahkto:VaultType ;
+                   rdfs:label "has vault type"@en ;
+                   skos:definition "Assigns a geometric or structural category to an individual vault."@en .
+
+
+###  https://w3id.org/ahkto/intersectsArchitecturalSpace
+ahkto:intersectsArchitecturalSpace rdf:type owl:ObjectProperty ;
+                                   owl:inverseOf ahkto:intersectsElement ;
+                                   rdfs:domain ahkto:ArchitecturalElement ;
+                                   rdfs:range ahkto:ArchitecturalSpace ;
+                                   rdfs:label "intersects architectural space"@en ;
+                                   skos:definition "Relates an architectural element to a space when the element crosses the spatial boundary and extends into the interior."@en .
+
+
+###  https://w3id.org/ahkto/intersectsElement
+ahkto:intersectsElement rdf:type owl:ObjectProperty ;
+                        rdfs:domain ahkto:ArchitecturalSpace ;
+                        rdfs:range ahkto:ArchitecturalElement ;
+                        rdfs:label "intersects element"@en ;
+                        skos:definition "Relates a space to an architectural element whose physical volume crosses the boundary of the space and extends into its interior."@en .
+
+
+###  https://w3id.org/ahkto/intersectsWith
+ahkto:intersectsWith rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf crm:P121_overlaps_with ;
+                     rdf:type owl:SymmetricProperty ;
+                     rdfs:domain [ rdf:type owl:Class ;
+                                   owl:unionOf ( ahkto:ArchitecturalSpace
+                                                 ahkto:Storey
+                                               )
+                                 ] ;
+                     rdfs:range [ rdf:type owl:Class ;
+                                  owl:unionOf ( ahkto:ArchitecturalSpace
+                                                ahkto:Storey
+                                              )
+                                ] ;
+                     rdfs:label "intersects with"@en ;
+                     skos:definition "Relates two spatial extents whose interiors overlap. Either extent may be an architectural space or a storey. The relation reads in both directions."@en .
+
+
+###  https://w3id.org/ahkto/isArchTypeOf
+ahkto:isArchTypeOf rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf crm:P2i_is_type_of ;
+                   rdfs:domain ahkto:ArchType ;
+                   rdfs:range ahkto:Arch ;
+                   rdfs:label "is arch type of"@en ;
+                   skos:definition "Inverse of ahkto:hasArchType. Read from the object to the subject: Assigns a form or construction category to an individual arch."@en .
+
+
+###  https://w3id.org/ahkto/isArchitecturalDecorationTypeOf
+ahkto:isArchitecturalDecorationTypeOf rdf:type owl:ObjectProperty ;
+                                      rdfs:subPropertyOf crm:P2i_is_type_of ;
+                                      rdfs:domain ahkto:ArchitecturalDecorationType ;
+                                      rdfs:range ahkto:ArchitecturalDecorativeFeature ;
+                                      rdfs:label "is architectural decoration type of"@en ;
+                                      skos:definition "Inverse of ahkto:hasArchitecturalDecorationType. Read from the object to the subject: Classifies a decorative feature by a recorded aspect of its medium, form or motif."@en .
+
+
+###  https://w3id.org/ahkto/isArchitecturalSpaceOf
+ahkto:isArchitecturalSpaceOf rdf:type owl:ObjectProperty ;
+                             rdfs:subPropertyOf crm:P59i_is_located_on_or_within ;
+                             rdfs:domain ahkto:ArchitecturalSpace ;
+                             rdfs:range ahkto:Building ;
+                             rdfs:label "is architectural space of"@en ;
+                             skos:definition "Inverse of ahkto:hasArchitecturalSpace. Read from the object to the subject: Relates a building to an identifiable architectural space belonging to it. This relation can describe a space extending across several storeys."@en .
+
+
+###  https://w3id.org/ahkto/isArchitecturalStratigraphicUnitOf
+ahkto:isArchitecturalStratigraphicUnitOf rdf:type owl:ObjectProperty ;
+                                         rdfs:subPropertyOf crm:P46i_forms_part_of ;
+                                         rdfs:domain ahkto:ArchitecturalStratigraphicUnit ;
+                                         rdfs:range ahkto:ArchitecturalElement ;
+                                         rdfs:label "is architectural stratigraphic unit of"@en ;
+                                         skos:definition "Inverse of ahkto:hasArchitecturalStratigraphicUnit. Read from the object to the subject: Relates an element to a recognisable portion of its fabric interpreted as evidence of construction, repair or alteration."@en .
+
+
+###  https://w3id.org/ahkto/isArchitecturalStyleOf
+ahkto:isArchitecturalStyleOf rdf:type owl:ObjectProperty ;
+                             rdfs:subPropertyOf crm:P2i_is_type_of ;
+                             rdfs:domain ahkto:ArchitecturalStyle ;
+                             rdfs:range [ rdf:type owl:Class ;
+                                          owl:unionOf ( ahkto:ArchitecturalElement
+                                                        ahkto:Building
+                                                      )
+                                        ] ;
+                             rdfs:label "is architectural style of"@en ;
+                             skos:definition "Inverse of ahkto:hasArchitecturalStyle. Read from the object to the subject: This property relates a building or an architectural element to an architectural style that characterises its formal composition, design principles, or decorative expression. Different architectural styles may be associated with the same building or element, reflecting stylistic variations, historical alterations, or later interventions. The assignment represents a stylistic classification and does not necessarily indicate the date of construction.."@en .
+
+
+###  https://w3id.org/ahkto/isBoundedBy
+ahkto:isBoundedBy rdf:type owl:ObjectProperty ;
+                  rdfs:domain ahkto:ArchitecturalSpace ;
+                  rdfs:range ahkto:ArchitecturalElement ;
+                  rdfs:label "is bounded by"@en ;
+                  skos:definition "Identifies an element that defines part of a space’s boundary. An open or partially enclosed space can have recorded boundaries."@en .
+
+
+###  https://w3id.org/ahkto/isBuildingTypeOf
+ahkto:isBuildingTypeOf rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf crm:P2i_is_type_of ;
+                       rdfs:domain ahkto:BuildingType ;
+                       rdfs:range ahkto:Building ;
+                       rdfs:label "is building type of"@en ;
+                       skos:definition "Inverse of ahkto:hasBuildingType. Read from the object to the subject: Classifies a building according to its use, function or architectural organisation."@en .
+
+
+###  https://w3id.org/ahkto/isClassicalOrderOf
+ahkto:isClassicalOrderOf rdf:type owl:ObjectProperty ;
+                         rdfs:subPropertyOf crm:P2i_is_type_of ;
+                         rdfs:domain ahkto:ClassicalOrder ;
+                         rdfs:range ahkto:ArchitecturalElement ;
+                         rdfs:label "is classical order of"@en ;
+                         skos:definition "Inverse of ahkto:hasClassicalOrder. Read from the object to the subject: This property relates an architectural element to a classical architectural order identified through its formal characteristics, proportions, and decorative details. It supports the classification of elements associated with the Doric, Ionic, Corinthian, Tuscan, or Composite orders, including columns, pilasters, capitals, and entablatures. The assignment reflects the architectural characteristics of the element and does not necessarily imply that it belongs to a complete classical order system."@en .
+
+
+###  https://w3id.org/ahkto/isComponentIDOf
+ahkto:isComponentIDOf rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf crm:P1i_identifies ;
+                      rdfs:domain ahkto:ComponentID ;
+                      rdfs:range [ rdf:type owl:Class ;
+                                   owl:unionOf ( crm:E24_Physical_Human-Made_Thing
+                                                 crm:E53_Place
+                                               )
+                                 ] ;
+                      rdfs:label "is component id of"@en ;
+                      skos:definition "Inverse of ahkto:hasComponentID. Read from the object to the subject: Associates an instance of E24 Physical Human-Made Thing or E53 Place with a component identifier assigned within a particular recording system. In AHKTO this covers physical architectural entities and spatial entities; the domain is the union of the two CRM classes."@en .
+
+
+###  https://w3id.org/ahkto/isConstructionTechniqueOf
+ahkto:isConstructionTechniqueOf rdf:type owl:ObjectProperty ;
+                                rdfs:subPropertyOf crm:P2i_is_type_of ;
+                                rdfs:domain ahkto:ConstructionTechnique ;
+                                rdfs:range [ rdf:type owl:Class ;
+                                             owl:unionOf ( ahkto:ArchitecturalElement
+                                                           ahkto:ArchitecturalStratigraphicUnit
+                                                           ahkto:Building
+                                                           ahkto:ConstructionalLayer
+                                                           ahkto:DiscreteBuildingUnit
+                                                         )
+                                           ] ;
+                                rdfs:label "is construction technique of"@en ;
+                                skos:definition "Inverse of ahkto:hasConstructionTechnique. Read from the object to the subject: Records a construction technique used to form or assemble a building, architectural element, architectural stratigraphic unit, constructional layer or discrete building unit."@en .
+
+
+###  https://w3id.org/ahkto/isConstructionalLayerOf
+ahkto:isConstructionalLayerOf rdf:type owl:ObjectProperty ;
+                              rdfs:subPropertyOf crm:P46i_forms_part_of ;
+                              rdfs:domain ahkto:ConstructionalLayer ;
+                              rdfs:range [ rdf:type owl:Class ;
+                                           owl:unionOf ( ahkto:ArchitecturalElement
+                                                         ahkto:ArchitecturalStratigraphicUnit
+                                                       )
+                                         ] ;
+                              rdfs:label "is constructional layer of"@en ;
+                              skos:definition "Inverse of ahkto:hasConstructionalLayer. Read from the object to the subject: Identifies a material layer within an element or a stratigraphic unit. Use evidence of position, fabric or function to distinguish the layer."@en .
+
+
+###  https://w3id.org/ahkto/isContainedAsASculptureIn
+ahkto:isContainedAsASculptureIn rdf:type owl:ObjectProperty ;
+                                rdfs:subPropertyOf crm:P53_has_former_or_current_location ;
+                                rdfs:domain ahkto:SculptureObject ;
+                                rdfs:range ahkto:ArchitecturalSpace ;
+                                rdfs:label "is contained as a sculpture in"@en ;
+                                skos:definition "Identifies the architectural space in which a sculpture object is located."@en .
+
+
+###  https://w3id.org/ahkto/isContainedAsAnArchitecturalSpaceIn
+ahkto:isContainedAsAnArchitecturalSpaceIn rdf:type owl:ObjectProperty ;
+                                          rdfs:subPropertyOf crm:P89_falls_within ;
+                                          rdfs:domain ahkto:ArchitecturalSpace ;
+                                          rdfs:range [ rdf:type owl:Class ;
+                                                       owl:unionOf ( ahkto:ArchitecturalSpace
+                                                                     ahkto:Storey
+                                                                   )
+                                                     ] ;
+                                          rdfs:label "is contained as an architectural space in"@en ;
+                                          skos:definition "Identifies the storey or architectural space within whose spatial extent an architectural space lies. This is the inverse of ahkto: contains architectural space and carries the same requirement of spatial containment. Its range is the union of ahkto:Storey and ahkto:ArchitecturalSpace."@en .
+
+
+###  https://w3id.org/ahkto/isContainedAsAnElementIn
+ahkto:isContainedAsAnElementIn rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf crm:P53_has_former_or_current_location ;
+                               rdfs:domain ahkto:ArchitecturalElement ;
+                               rdfs:range ahkto:ArchitecturalSpace ;
+                               rdfs:label "is contained as an element in"@en ;
+                               skos:definition "Identifies the architectural space containing an architectural element."@en .
+
+
+###  https://w3id.org/ahkto/isDecorativeFeatureOf
+ahkto:isDecorativeFeatureOf rdf:type owl:ObjectProperty ;
+                            rdfs:subPropertyOf crm:P46i_forms_part_of ;
+                            rdfs:domain ahkto:ArchitecturalDecorativeFeature ;
+                            rdfs:range ahkto:ArchitecturalElement ;
+                            rdfs:label "is decorative feature of"@en ;
+                            skos:definition "Inverse of ahkto:hasDecorativeFeature. Read from the object to the subject: Identifies decoration executed on or in the material of an element and dependent on that support."@en .
+
+
+###  https://w3id.org/ahkto/isDiscreteBuildingUnitOf
+ahkto:isDiscreteBuildingUnitOf rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf crm:P46i_forms_part_of ;
+                               rdfs:domain ahkto:DiscreteBuildingUnit ;
+                               rdfs:range [ rdf:type owl:Class ;
+                                            owl:unionOf ( ahkto:ArchitecturalElement
+                                                          ahkto:ArchitecturalStratigraphicUnit
+                                                          ahkto:ConstructionalLayer
+                                                        )
+                                          ] ;
+                               rdfs:label "is discrete building unit of"@en ;
+                               skos:definition "Inverse of ahkto:hasDiscreteBuildingUnit. Read from the object to the subject: Identifies an individual piece of construction fabric within any of the three stated domains. Multiple descriptions may refer to the same physical unit."@en .
+
+
+###  https://w3id.org/ahkto/isDomeTypeOf
+ahkto:isDomeTypeOf rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf crm:P2i_is_type_of ;
+                   rdfs:domain ahkto:DomeType ;
+                   rdfs:range ahkto:Dome ;
+                   rdfs:label "is dome type of"@en ;
+                   skos:definition "Inverse of ahkto:hasDomeType. Read from the object to the subject: Assigns a form or construction category to an individual dome."@en .
+
+
+###  https://w3id.org/ahkto/isElementOf
+ahkto:isElementOf rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf crm:P46i_forms_part_of ;
+                  rdfs:domain ahkto:ArchitecturalElement ;
+                  rdfs:range ahkto:Building ;
+                  rdfs:label "is element of"@en ;
+                  skos:definition "Inverse of ahkto:hasElement. Read from the object to the subject: Relates a building to a physical element of its fabric. Record the host building even when the element also bounds two spaces."@en .
+
+
+###  https://w3id.org/ahkto/isInformationResourceOf
+ahkto:isInformationResourceOf rdf:type owl:ObjectProperty ;
+                              rdfs:subPropertyOf crm:P67_refers_to ;
+                              rdfs:domain crm:E73_Information_Object ;
+                              rdfs:range [ rdf:type owl:Class ;
+                                           owl:unionOf ( crm:E24_Physical_Human-Made_Thing
+                                                         crm:E53_Place
+                                                       )
+                                         ] ;
+                              rdfs:label "is information resource of"@en ;
+                              skos:definition "This is the inverse of ahkto: has information resource. It associates an information resource with a physical human-made thing or place that the resource refers to, describes, documents, depicts or otherwise concerns. It carries the same qualifications concerning representation, accuracy and historical validity as the forward property."@en .
+
+
+###  https://w3id.org/ahkto/isMasonryUnitTypeOf
+ahkto:isMasonryUnitTypeOf rdf:type owl:ObjectProperty ;
+                          rdfs:subPropertyOf crm:P2i_is_type_of ;
+                          rdfs:domain ahkto:MasonryUnitType ;
+                          rdfs:range ahkto:MasonryUnit ;
+                          rdfs:label "is masonry unit type of"@en ;
+                          skos:definition "Inverse of ahkto:hasMasonryUnitType. Read from the object to the subject: Classifies an individual masonry unit by its manufacture, form or constructional use."@en .
+
+
+###  https://w3id.org/ahkto/isPartOf
+ahkto:isPartOf rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf crm:P46i_forms_part_of ;
+               rdfs:domain [ rdf:type owl:Class ;
+                             owl:unionOf ( ahkto:ArchitecturalElement
+                                           ahkto:SculptureObject
+                                         )
+                           ] ;
+               rdfs:range ahkto:ArchitecturalElement ;
+               rdfs:label "is part of"@en ;
+               skos:definition "Inverse of ahkto:hasPart. Read from the object to the subject: Relates an element to a constituent element or an incorporated sculpture. Installation as part of the host distinguishes this relation from the presence of an object in the same room."@en .
+
+
+###  https://w3id.org/ahkto/isStoreyOf
+ahkto:isStoreyOf rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf crm:P59i_is_located_on_or_within ;
+                 rdfs:domain ahkto:Storey ;
+                 rdfs:range ahkto:Building ;
+                 rdfs:label "is storey of"@en ;
+                 skos:definition "Inverse of ahkto:hasStorey. Read from the object to the subject: Identifies a level within the vertical organisation of a building."@en .
+
+
+###  https://w3id.org/ahkto/isVaultTypeOf
+ahkto:isVaultTypeOf rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf crm:P2i_is_type_of ;
+                    rdfs:domain ahkto:VaultType ;
+                    rdfs:range ahkto:Vault ;
+                    rdfs:label "is vault type of"@en ;
+                    skos:definition "Inverse of ahkto:hasVaultType. Read from the object to the subject: Assigns a geometric or structural category to an individual vault."@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://w3id.org/ahkto/Acroteria
+ahkto:Acroteria rdf:type owl:Class ;
+                rdfs:subClassOf ahkto:ArchitecturalElement ;
+                rdfs:label "Acroteria"@en ;
+                skos:definition "An ornament placed at the summit or at a lower corner of a pediment. Each ornament can be recorded individually, whether it takes the form of foliage, a figure or another sculptural motif."@en ;
+                ahkto:hasAATReference <http://vocab.getty.edu/aat/300002214> .
+
+
+###  https://w3id.org/ahkto/Aedicules
+ahkto:Aedicules rdf:type owl:Class ;
+                rdfs:subClassOf ahkto:ArchitecturalAssemblies ;
+                rdfs:label "Aedicules"@en ;
+                skos:definition "A small shrine or architectural frame that gives a niche, image or opening the form of a miniature building. Supports and a crowning member define the frame."@en ;
+                ahkto:hasAATReference <http://vocab.getty.edu/aat/300002574> .
+
+
+###  https://w3id.org/ahkto/Aisle
+ahkto:Aisle rdf:type owl:Class ;
+            rdfs:subClassOf ahkto:ArchitecturalSpace ;
+            rdfs:label "Aisle"@en ;
+            skos:definition "A longitudinal architectural space alongside a nave, choir or other principal space, commonly separated from it by columns, piers or an arcade. It may provide circulation or accommodate subsidiary liturgical functions."@en ;
+            ahkto:hasAATReference <http://vocab.getty.edu/aat/300004284> .
+
+
+###  https://w3id.org/ahkto/Apse
+ahkto:Apse rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalSpace ;
+           rdfs:label "Apse"@en ;
+           skos:definition "An architectural space forming a semicircular or polygonal termination of a larger space, commonly at the end of a church choir, nave or aisle. The class identifies the spatial region; its enclosing wall and vault are recorded as architectural elements."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300004607> .
+
+
+###  https://w3id.org/ahkto/Arch
+ahkto:Arch rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalElement ;
+           rdfs:label "Arch"@en ;
+           skos:definition "A curved or pointed construction spanning an opening and transmitting load to supports at its springings. Its constituent voussoirs may be recorded individually."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300000994> .
+
+
+###  https://w3id.org/ahkto/ArchType
+ahkto:ArchType rdf:type owl:Class ;
+               rdfs:subClassOf crm:E55_Type ;
+               rdfs:label "Arch Type"@en ;
+               skos:definition "A controlled concept used to classify an arch by a stated criterion such as profile or construction."@en .
+
+
+###  https://w3id.org/ahkto/ArchitecturalAssemblies
+ahkto:ArchitecturalAssemblies rdf:type owl:Class ;
+                              rdfs:subClassOf ahkto:ArchitecturalElement ;
+                              rdfs:label "Architectural Assemblies"@en ;
+                              skos:definition "An arrangement of architectural elements identifiable as a single composition. Its identity depends on how the members work together, even where individual elements also have records."@en .
+
+
+###  https://w3id.org/ahkto/ArchitecturalDecorationType
+ahkto:ArchitecturalDecorationType rdf:type owl:Class ;
+                                  rdfs:subClassOf crm:E55_Type ;
+                                  rdfs:label "Architectural Decoration Type"@en ;
+                                  skos:definition "A controlled concept classifying an architectural decorative feature by its form, medium or motif. The same concept may describe decorative features on different supporting elements."@en .
+
+
+###  https://w3id.org/ahkto/ArchitecturalDecorativeFeature
+ahkto:ArchitecturalDecorativeFeature rdf:type owl:Class ;
+                                     rdfs:subClassOf crm:E25_Human-Made_Feature ;
+                                     rdfs:label "Architectural Decorative Feature"@en ;
+                                     skos:definition """This class comprises identifiable decorative features intentionally created on or within architectural elements through human activity. Such features are physically integrated with their supporting architectural elements and cannot be separated from them without altering their physical integrity.
+
+Instances of this class may include figurative paintings, frescoes, graffiti, carved reliefs, ornamental motifs, decorative moldings, and modeled stucco decorations executed directly on architectural surfaces. These features may serve aesthetic, artistic, symbolic, or iconographic purposes and do not necessarily perform a structural function."""@en ;
+                                     ahkto:hasAATReference <http://vocab.getty.edu/aat/300378995> .
+
+
+###  https://w3id.org/ahkto/ArchitecturalElement
+ahkto:ArchitecturalElement rdf:type owl:Class ;
+                           rdfs:subClassOf crm:E24_Physical_Human-Made_Thing ;
+                           rdfs:label "Architectural Element"@en ;
+                           skos:definition "A physically identifiable element of an architectural work, distinguished by its architectural form, function, or constructional characteristics, whether or not it constitutes an independently manufactured or assembled unit."@en ;
+                           ahkto:hasAATReference <http://vocab.getty.edu/aat/300000885> .
+
+
+###  https://w3id.org/ahkto/ArchitecturalSpace
+ahkto:ArchitecturalSpace rdf:type owl:Class ;
+                         rdfs:subClassOf crm:E53_Place ;
+                         rdfs:label "Architectural Space"@en ;
+                         skos:definition """This class comprises identifiable spatial regions within or associated with architectural works, defined by their architectural configuration, spatial boundaries, or architectural functions. Instances of this class may be enclosed, partially enclosed, or open spaces, including rooms, halls, corridors, naves, chapels, and courtyards.
+
+An architectural space may be defined or bounded by one or more architectural elements, such as walls, columns, floors, and vaults. The spatial extent of an architectural space may overlap with the physical volume occupied by architectural elements, depending on how its boundaries are defined. Architectural spaces may contain physical objects, including furniture, sculptures, and other movable or immovable objects.
+
+Instances of this class may be associated with a building as a whole or with a particular storey. They may also extend across multiple storeys and have spatial relationships with other architectural spaces, such as adjacency and containment."""@en ;
+                         ahkto:hasAATReference <http://vocab.getty.edu/aat/300420294> .
+
+
+###  https://w3id.org/ahkto/ArchitecturalStratigraphicUnit
+ahkto:ArchitecturalStratigraphicUnit rdf:type owl:Class ;
+                                     rdfs:subClassOf crm:E24_Physical_Human-Made_Thing ;
+                                     rdfs:label "Architectural Stratigraphic Unit"@en ;
+                                     skos:definition """This class comprises physically identifiable portions of historic buildings formed through distinguishable episodes of human construction, reconstruction, modification, or repair. Each instance represents a stratigraphically coherent physical unit, which may consist of multiple materials or construction elements, with recognizable boundaries or discontinuities that distinguish it from adjacent building fabric and provide evidence of its formation history.
+
+Instances may remain physically integrated with the surrounding building fabric while retaining a distinct stratigraphic identity. Their identification does not necessarily require a precise date or attribution to a known historical event."""@en .
+
+
+###  https://w3id.org/ahkto/ArchitecturalStyle
+ahkto:ArchitecturalStyle rdf:type owl:Class ;
+                         rdfs:subClassOf crm:E55_Type ;
+                         rdfs:label "Architectural Style"@en ;
+                         skos:definition "This class comprises controlled concepts used to classify buildings and architectural elements according to characteristic formal, compositional and decorative features associated with recognised architectural styles or historical traditions. Stylistic categories may be identified through architectural design, proportions, ornamentation and other morphological characteristics. An entity may be associated with multiple architectural styles where construction, modification or restoration reflects different stylistic influences."@en .
+
+
+###  https://w3id.org/ahkto/Architrave
+ahkto:Architrave rdf:type owl:Class ;
+                 rdfs:subClassOf ahkto:ArchitecturalElement ;
+                 rdfs:label "Architrave"@en ;
+                 skos:definition "In the context of a classical entablature, the lowermost horizontal division immediately above the supports."@en ;
+                 ahkto:hasAATReference <http://vocab.getty.edu/aat/300001780> .
+
+
+###  https://w3id.org/ahkto/Ashlar
+ahkto:Ashlar rdf:type owl:Class ;
+             rdfs:subClassOf ahkto:DiscreteBuildingUnit ;
+             rdfs:label "Ashlar"@en ;
+             skos:definition "An individual dressed building stone with accurately worked bedding and joint faces. Here the record identifies a block within the masonry."@en ;
+             ahkto:hasAATReference <http://vocab.getty.edu/aat/300011701> .
+
+
+###  https://w3id.org/ahkto/Audio
+ahkto:Audio rdf:type owl:Class ;
+            rdfs:subClassOf crm:E73_Information_Object ;
+            rdfs:label "Audio"@en ;
+            skos:definition "This class comprises identifiable information resources whose content is primarily expressed through sound. It includes audio recordings, oral histories, interviews, spoken narratives, and environmental or architectural sound recordings associated with built heritage. Audio resources may document actual events and existing conditions, communicate historical interpretations, or present proposed experiences and narratives. The class is defined by its auditory form rather than its documentary purpose, linguistic content, recording technology, or digital file format."@en ;
+            ahkto:hasAATReference <http://vocab.getty.edu/aat/300028633> .
+
+
+###  https://w3id.org/ahkto/BIMModel
+ahkto:BIMModel rdf:type owl:Class ;
+               rdfs:subClassOf crm:E73_Information_Object ;
+               rdfs:label "BIM Model"@en ;
+               skos:definition "This class comprises identifiable digital building information resources that organize architectural and construction-related information through structured representations of buildings, their components, attributes, and relationships. BIM models may integrate geometric representations with semantic descriptions, material information, spatial organization, and other building-related data. They may describe existing buildings, proposed designs, historical reconstructions, or conservation interventions. The class includes Heritage Building Information Models (HBIM) and is independent of a particular authoring application, exchange format, or geometric representation method. Unlike a purely geometric model, a BIM model provides an explicit information structure for representing building elements and their associated properties and relationships."@en .
+
+
+###  https://w3id.org/ahkto/Building
+ahkto:Building rdf:type owl:Class ;
+               rdfs:subClassOf crm:E24_Physical_Human-Made_Thing ;
+               rdfs:label "Building"@en ;
+               skos:definition "This class comprises physically constructed buildings that form identifiable architectural wholes, consisting of interconnected architectural elements and enclosing or organising spaces. A building may contain multiple storeys and architectural spaces and retains its identity despite changes in function or internal spatial organisation."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300004792> .
+
+
+###  https://w3id.org/ahkto/BuildingType
+ahkto:BuildingType rdf:type owl:Class ;
+                   rdfs:subClassOf crm:E55_Type ;
+                   rdfs:label "Building Type"@en ;
+                   skos:definition "This class comprises controlled concepts used to classify buildings according to their intended function, historical or current use, or architectural organization. Instances of this class may describe functional or typological categories, and a building may be assigned multiple types or different classifications over time as its use or interpretation changes."@en .
+
+
+###  https://w3id.org/ahkto/Chapel
+ahkto:Chapel rdf:type owl:Class ;
+             rdfs:subClassOf ahkto:ArchitecturalSpace ;
+             rdfs:label "Chapel"@en ;
+             skos:definition "An architectural space used for Christian worship or devotion within or attached to a larger building, often associated with an altar. This class represents the chapel space; a freestanding chapel considered as a physical building is represented as ahkto:Building."@en ;
+             ahkto:hasAATReference <http://vocab.getty.edu/aat/300004590> .
+
+
+###  https://w3id.org/ahkto/Choir
+ahkto:Choir rdf:type owl:Class ;
+            rdfs:subClassOf ahkto:ArchitecturalSpace ;
+            rdfs:label "Choir"@en ;
+            skos:definition "An architectural space in a church reserved for choristers, commonly situated between the nave and the sanctuary. It denotes the space occupied by the choir rather than the singers or the choir stalls."@en ;
+            ahkto:hasAATReference <http://vocab.getty.edu/aat/300104479> .
+
+
+###  https://w3id.org/ahkto/ClassicalOrder
+ahkto:ClassicalOrder rdf:type owl:Class ;
+                     rdfs:subClassOf crm:E55_Type ;
+                     rdfs:label "Classical Order"@en ;
+                     skos:definition "This class comprises controlled concepts representing classical architectural orders used to classify architectural elements according to their formal and stylistic characteristics. Five named individuals are predefined in AHKTO: Doric, Ionic, Corinthian, Tuscan, and Composite orders. Each individual is associated with a corresponding Getty Art & Architecture Thesaurus (AAT) concept as a terminological reference."@en ;
+                     ahkto:hasAATReference <http://vocab.getty.edu/aat/300404750> .
+
+
+###  https://w3id.org/ahkto/Column
+ahkto:Column rdf:type owl:Class ;
+             rdfs:subClassOf ahkto:ArchitecturalElement ;
+             rdfs:label "Column"@en ;
+             skos:definition "An upright architectural member with a shaft, used to carry a load or to express support. The shaft, capital and any base may be identified individually."@en ;
+             ahkto:hasAATReference <http://vocab.getty.edu/aat/300001571> .
+
+
+###  https://w3id.org/ahkto/ColumnBase
+ahkto:ColumnBase rdf:type owl:Class ;
+                 rdfs:subClassOf ahkto:ArchitecturalElement ;
+                 rdfs:label "Column Base"@en ;
+                 skos:definition "The lower member on which a column shaft stands. Plinths and mouldings may be recorded as parts where survey resolution permits."@en ;
+                 ahkto:hasAATReference <http://vocab.getty.edu/aat/300233843> .
+
+
+###  https://w3id.org/ahkto/ColumnCapital
+ahkto:ColumnCapital rdf:type owl:Class ;
+                    rdfs:subClassOf ahkto:ArchitecturalElement ;
+                    rdfs:label "Column Capital"@en ;
+                    skos:definition "The upper member of a column, at the transition from shaft to the element above. The capital may provide evidence for assigning a classical order."@en ;
+                    ahkto:hasAATReference <http://vocab.getty.edu/aat/300001662> .
+
+
+###  https://w3id.org/ahkto/ColumnShaft
+ahkto:ColumnShaft rdf:type owl:Class ;
+                  rdfs:subClassOf ahkto:ArchitecturalElement ;
+                  rdfs:label "Column Shaft"@en ;
+                  skos:definition "The main upright body of a column between its foot and capital. A shaft can consist of several drums while remaining one architectural element."@en ;
+                  ahkto:hasAATReference <http://vocab.getty.edu/aat/300001754> .
+
+
+###  https://w3id.org/ahkto/ComponentID
+ahkto:ComponentID rdf:type owl:Class ;
+                  rdfs:subClassOf crm:E42_Identifier ;
+                  rdfs:label "Component ID"@en ;
+                  skos:definition "An identifier assigned to distinguish a particular architectural entity within a survey, inventory or information system. The same component may carry identifiers from more than one scheme."@en .
+
+
+###  https://w3id.org/ahkto/ConstructionTechnique
+ahkto:ConstructionTechnique rdf:type owl:Class ;
+                            rdfs:subClassOf crm:E55_Type ;
+                            rdfs:label "Construction Technique"@en ;
+                            skos:definition "A controlled concept denoting a method of assembling, shaping or applying building fabric. The same technique can classify work undertaken at different dates."@en ;
+                            ahkto:hasAATReference <http://vocab.getty.edu/aat/300379526> .
+
+
+###  https://w3id.org/ahkto/ConstructionalLayer
+ahkto:ConstructionalLayer rdf:type owl:Class ;
+                          rdfs:subClassOf crm:E24_Physical_Human-Made_Thing ;
+                          rdfs:label "Constructional Layer"@en ;
+                          skos:definition "A physically identifiable layer of an architectural element, distinguished by its material composition, constructional function, or position within a layered assembly. It may constitute a structural, protective, or finishing layer and can be identified as a distinct physical part regardless of whether it was formed through a single or multiple construction activities."@en .
+
+
+###  https://w3id.org/ahkto/Cornice
+ahkto:Cornice rdf:type owl:Class ;
+              rdfs:subClassOf ahkto:ArchitecturalElement ;
+              rdfs:label "Cornice"@en ;
+              skos:definition "A projecting horizontal member that crowns an entablature or terminates a wall. The projection may also throw rainwater clear of the surface below."@en ;
+              ahkto:hasAATReference <http://vocab.getty.edu/aat/300001788> .
+
+
+###  https://w3id.org/ahkto/Crypt
+ahkto:Crypt rdf:type owl:Class ;
+            rdfs:subClassOf ahkto:ArchitecturalSpace ;
+            rdfs:label "Crypt"@en ;
+            skos:definition "An architectural space situated wholly or partly below the principal level of a church or other religious building, often used for burial, relics or worship. Its underground position does not by itself make it a storey."@en ;
+            ahkto:hasAATReference <http://vocab.getty.edu/aat/300004618> .
+
+
+###  https://w3id.org/ahkto/DiscreteBuildingUnit
+ahkto:DiscreteBuildingUnit rdf:type owl:Class ;
+                           rdfs:subClassOf crm:E24_Physical_Human-Made_Thing ;
+                           rdfs:label "Discrete Building Unit"@en ;
+                           skos:definition "An individually distinguishable piece of building fabric used in construction or assembly. Its physical boundaries allow the same piece to be followed through reuse or displacement."@en .
+
+
+###  https://w3id.org/ahkto/Dome
+ahkto:Dome rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalElement ;
+           rdfs:label "Dome"@en ;
+           skos:definition "A curved covering rising above a space around a central area or axis. This class identifies the physical covering, including domes formed by several shells."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300001280> .
+
+
+###  https://w3id.org/ahkto/DomeType
+ahkto:DomeType rdf:type owl:Class ;
+               rdfs:subClassOf crm:E55_Type ;
+               rdfs:label "Dome Type"@en ;
+               skos:definition "A controlled concept used to classify domes by form or construction. The classification can describe a shell arrangement independently of its material."@en .
+
+
+###  https://w3id.org/ahkto/Door
+ahkto:Door rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalElement ;
+           rdfs:label "Door"@en ;
+           skos:definition "A physical closure element fitted to an entrance or passage opening, consisting of one or more leaves and, where recorded as a unit, its associated frame and fittings. The class identifies the constructed element rather than the void of the doorway or the larger portal composition."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300002803> .
+
+
+###  https://w3id.org/ahkto/Drawing
+ahkto:Drawing rdf:type owl:Class ;
+              rdfs:subClassOf crm:E73_Information_Object ;
+              rdfs:label "Drawing"@en ;
+              skos:definition "This class comprises identifiable graphical information resources that represent architectural forms, spatial configurations, dimensions, construction details, or design concepts through lines, symbols, annotations, and other graphic conventions. It includes manually produced and computer-aided drawings, such as architectural plans, elevations, sections, measured survey drawings, technical drawings, and reconstruction drawings. Drawings may document existing or historical conditions, communicate design proposals, or express hypothetical interpretations of architectural structures. The class concerns the informational content of drawings, independently of their production technique, physical support, or digital format. Two-dimensional CAD drawings are included, whereas three-dimensional geometric models are represented separately."@en ;
+              ahkto:hasAATReference <http://vocab.getty.edu/aat/300033973> ,
+                                    <http://vocab.getty.edu/aat/300034395> ,
+                                    <http://vocab.getty.edu/aat/300034787> .
+
+
+###  https://w3id.org/ahkto/EngagedColumn
+ahkto:EngagedColumn rdf:type owl:Class ;
+                    rdfs:subClassOf ahkto:ArchitecturalElement ;
+                    rdfs:label "Engaged Column"@en ;
+                    skos:definition "A column whose shaft projects from and is partly embedded in a wall or pier. Its exposed shaft retains the profile of a column."@en ;
+                    ahkto:hasAATReference <http://vocab.getty.edu/aat/300001638> .
+
+
+###  https://w3id.org/ahkto/Entablature
+ahkto:Entablature rdf:type owl:Class ;
+                  rdfs:subClassOf ahkto:ArchitecturalElement ;
+                  rdfs:label "Entablature"@en ;
+                  skos:definition "The horizontal superstructure of a classical order. Its architrave, frieze and cornice can be recorded individually even where they are cut from the same stone."@en ;
+                  ahkto:hasAATReference <http://vocab.getty.edu/aat/300001770> .
+
+
+###  https://w3id.org/ahkto/Facade
+ahkto:Facade rdf:type owl:Class ;
+             rdfs:subClassOf ahkto:ArchitecturalAssemblies ;
+             rdfs:label "Facade"@en ;
+             skos:definition "The exterior face of a building considered as a composed whole, including its openings, divisions and applied elements. Each elevation may be documented separately."@en ;
+             ahkto:hasAATReference <http://vocab.getty.edu/aat/300002526> .
+
+
+###  https://w3id.org/ahkto/FinalRender
+ahkto:FinalRender rdf:type owl:Class ;
+                  rdfs:subClassOf ahkto:ConstructionalLayer ;
+                  rdfs:label "Final Render"@en ;
+                  skos:definition "The outer finishing coat of a render system. The surface may be worked or coloured, while the coat remains identifiable by its position and material extent."@en .
+
+
+###  https://w3id.org/ahkto/Frieze
+ahkto:Frieze rdf:type owl:Class ;
+             rdfs:subClassOf ahkto:ArchitecturalElement ;
+             rdfs:label "Frieze"@en ;
+             skos:definition "The middle division of an entablature, between architrave and cornice. Surface carving may be recorded as a decorative feature of the frieze."@en ;
+             ahkto:hasAATReference <http://vocab.getty.edu/aat/300001816> .
+
+
+###  https://w3id.org/ahkto/GeometricModel
+ahkto:GeometricModel rdf:type owl:Class ;
+                     rdfs:subClassOf crm:E73_Information_Object ;
+                     rdfs:label "Geometric Model"@en ;
+                     skos:definition "This class comprises identifiable digital information resources that represent the three-dimensional geometry of physical or conceptual objects through explicit or mathematically defined geometric structures. Such representations may include polygonal meshes, boundary representations, NURBS curves and surfaces, solid models, and parametric geometric models. Geometric models may describe surveyed architectural conditions, document historical configurations, support hypothetical reconstructions, or communicate design proposals. The class emphasizes geometric representation and does not require the explicit semantic classification of architectural components or the information structures characteristic of Building Information Modeling."@en .
+
+
+###  https://w3id.org/ahkto/Keystone
+ahkto:Keystone rdf:type owl:Class ;
+               rdfs:subClassOf ahkto:DiscreteBuildingUnit ;
+               rdfs:label "Keystone"@en ;
+               skos:definition "The crown unit closing an arch or a corresponding convergence of vault members. Record its position in the arch separately from any carving on its exposed face."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300001183> .
+
+
+###  https://w3id.org/ahkto/LevellingCoat
+ahkto:LevellingCoat rdf:type owl:Class ;
+                    rdfs:subClassOf ahkto:ConstructionalLayer ;
+                    rdfs:label "Levelling Coat"@en ;
+                    skos:definition "A preparatory coat applied to fill irregularities and establish a plane for a later finish. Its position beneath that finish helps identify it in an exposed section."@en .
+
+
+###  https://w3id.org/ahkto/MasonryLayer
+ahkto:MasonryLayer rdf:type owl:Class ;
+                   rdfs:subClassOf ahkto:ConstructionalLayer ;
+                   rdfs:label "Masonry Layer"@en ;
+                   skos:definition "A coherent thickness of masonry within a larger element, distinguished by its position or construction. A layer can include numerous stones or bricks and their joints."@en .
+
+
+###  https://w3id.org/ahkto/MasonryUnit
+ahkto:MasonryUnit rdf:type owl:Class ;
+                  rdfs:subClassOf ahkto:DiscreteBuildingUnit ;
+                  rdfs:label "Masonry Unit"@en ;
+                  skos:definition "An individual stone, brick or block laid as a constituent of masonry. A record identifies one unit even when many units share the same manufactured type."@en ;
+                  ahkto:hasAATReference <http://vocab.getty.edu/aat/300159910> .
+
+
+###  https://w3id.org/ahkto/MasonryUnitType
+ahkto:MasonryUnitType rdf:type owl:Class ;
+                      rdfs:subClassOf crm:E55_Type ;
+                      rdfs:label "Masonry Unit Type"@en ;
+                      skos:definition "A controlled concept for classifying individual masonry units by form, manufacture or constructional use."@en .
+
+
+###  https://w3id.org/ahkto/Nave
+ahkto:Nave rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalSpace ;
+           rdfs:label "Nave"@en ;
+           skos:definition "The principal longitudinal architectural space of a church, commonly accommodating the congregation and distinguished from adjacent aisles by arcades or colonnades. Its spatial extent is recorded separately from the physical elements that bound it."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300004627> .
+
+
+###  https://w3id.org/ahkto/Niche
+ahkto:Niche rdf:type owl:Class ;
+            rdfs:subClassOf ahkto:ArchitecturalElement ;
+            rdfs:label "Niche"@en ;
+            skos:definition "A recess formed in the face of a wall or another architectural element. Its back and sides define a distinct feature that may be recorded independently of any object displayed inside it."@en ;
+            ahkto:hasAATReference <http://vocab.getty.edu/aat/300002704> .
+
+
+###  https://w3id.org/ahkto/Pediment
+ahkto:Pediment rdf:type owl:Class ;
+               rdfs:subClassOf ahkto:ArchitecturalElement ;
+               rdfs:label "Pediment"@en ;
+               skos:definition "A crowning element in the form of a gable above a portico, doorway or window. A pediment can be triangular, curved or broken. It includes the framing cornices and the field they enclose."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300002726> .
+
+
+###  https://w3id.org/ahkto/Photograph
+ahkto:Photograph rdf:type owl:Class ;
+                 rdfs:subClassOf crm:E73_Information_Object ;
+                 rdfs:label "Photograph"@en ;
+                 skos:definition "This class comprises identifiable information resources consisting of still photographic images produced through photographic processes, including analog and digital photography and the digitization of photographic originals. It includes historical photographs, contemporary survey photographs, detailed architectural photographs, and photographic documentation of construction and conservation activities. Photographs may depict existing architectural conditions, historical states, physical models, or proposed architectural designs. The class refers to photographic information content independently of its physical or digital carrier, file format, documentary function, or interpretation."@en ;
+                 ahkto:hasAATReference <http://vocab.getty.edu/aat/300046300> .
+
+
+###  https://w3id.org/ahkto/Pier
+ahkto:Pier rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalElement ;
+           rdfs:label "Pier"@en ;
+           skos:definition "A substantial upright support that carries the loads of an arch, vault or beam down to its footing. Its cross-section may be compound or polygonal."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300000953> .
+
+
+###  https://w3id.org/ahkto/Pilaster
+ahkto:Pilaster rdf:type owl:Class ;
+               rdfs:subClassOf ahkto:ArchitecturalElement ;
+               rdfs:label "Pilaster"@en ;
+               skos:definition "A shallow rectangular upright projecting from a wall face, often articulated with a base and capital. Its visible form can express an order even where the wall carries the load."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300002737> .
+
+
+###  https://w3id.org/ahkto/PointCloud
+ahkto:PointCloud rdf:type owl:Class ;
+                 rdfs:subClassOf crm:E73_Information_Object ;
+                 rdfs:label "Point Cloud"@en ;
+                 skos:definition "This class comprises identifiable digital information resources representing three-dimensional spatial information through collections of discrete points defined by spatial coordinates and, where available, additional attributes such as color, intensity, or surface classification. Point clouds may be generated through terrestrial laser scanning, photogrammetry, or other spatial data acquisition and processing techniques. They may represent surveyed architectural conditions, reconstructed historical configurations, or digitally generated design geometries. The class is distinguished from surface-based or parametric geometric models by its point-based spatial representation and is independent of the file format or acquisition method."@en .
+
+
+###  https://w3id.org/ahkto/PortalAssembly
+ahkto:PortalAssembly rdf:type owl:Class ;
+                     rdfs:subClassOf ahkto:ArchitecturalAssemblies ;
+                     rdfs:label "PortalAssembly"@en ;
+                     skos:definition "A physically identifiable composition of architectural elements framing and articulating an entrance. It may include jambs, columns or pilasters, an arch or lintel, an entablature, a pediment and an associated door. It denotes the assembled physical composition rather than the entrance opening or the door alone. Individual members can be related to the assembly through ahkto: has part."@en ;
+                     ahkto:hasAATReference <http://vocab.getty.edu/aat/300076641> .
+
+
+###  https://w3id.org/ahkto/Presbytery
+ahkto:Presbytery rdf:type owl:Class ;
+                 rdfs:subClassOf ahkto:ArchitecturalSpace ;
+                 rdfs:label "Presbytery"@en ;
+                 skos:definition "An architectural space in a church reserved for the clergy in the area between the choir and the sanctuary. Its extent follows the documented liturgical and architectural arrangement and may differ between buildings or historical phases."@en ;
+                 ahkto:hasAATReference <http://vocab.getty.edu/aat/300005648> .
+
+
+###  https://w3id.org/ahkto/Roof
+ahkto:Roof rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalElement ;
+           rdfs:label "Roof"@en ;
+           skos:definition "The upper construction that shelters a building from the weather, including its supporting and covering members where these are documented together."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300002098> .
+
+
+###  https://w3id.org/ahkto/RoofingTile
+ahkto:RoofingTile rdf:type owl:Class ;
+                  rdfs:subClassOf ahkto:DiscreteBuildingUnit ;
+                  rdfs:label "Roofing Tile"@en ;
+                  skos:definition "An individual tile made to form part of an overlapping or interlocking roof covering. Its record may describe a unit in place or one recovered from the roof."@en ;
+                  ahkto:hasAATReference <http://vocab.getty.edu/aat/300010699> .
+
+
+###  https://w3id.org/ahkto/Sacristy
+ahkto:Sacristy rdf:type owl:Class ;
+               rdfs:subClassOf ahkto:ArchitecturalSpace ;
+               rdfs:label "Sacristy"@en ;
+               skos:definition "An architectural space associated with a church in which vestments, sacred vessels and other liturgical objects are kept and preparations for worship take place. It denotes the room or spatial region rather than its contents."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300004631> .
+
+
+###  https://w3id.org/ahkto/SculptureObject
+ahkto:SculptureObject rdf:type owl:Class ;
+                      rdfs:subClassOf crm:E22_Human-Made_Object ;
+                      rdfs:label "Sculpture Object"@en ;
+                      skos:definition "This class comprises identifiable, independently produced three-dimensional sculptural objects created through human activity, including statues, figurative sculptures, and ornamental sculptures. Such objects may exist independently or be incorporated into architectural elements as decorative components."@en ;
+                      ahkto:hasAATReference <http://vocab.getty.edu/aat/300047090> .
+
+
+###  https://w3id.org/ahkto/Serliana
+ahkto:Serliana rdf:type owl:Class ;
+               rdfs:subClassOf ahkto:ArchitecturalAssemblies ;
+               rdfs:label "Serliana"@en ;
+               skos:definition "A three-bay composition with an arched central opening and lower, flat-headed openings on either side. Record the complete composition at this level and its central arch as a component."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300311053> .
+
+
+###  https://w3id.org/ahkto/Storey
+ahkto:Storey rdf:type owl:Class ;
+             rdfs:subClassOf crm:E53_Place ;
+             rdfs:label "Storey"@en ;
+             skos:definition """This class comprises identifiable spatial regions corresponding to the vertical organization of a building into distinct levels. Instances of this class represent spatial subdivisions of a building generally associated with a particular elevation or range of elevations.
+
+A storey may comprise one or more architectural spaces and may be associated with architectural elements located within or defining that level. Its spatial extent may be determined by the architectural configuration and vertical organization of the building.
+
+Instances of this class represent spatial regions rather than physical construction elements, and therefore should be distinguished from floor slabs, floor finishes, and other architectural elements forming the physical boundaries of a storey."""@en ;
+             ahkto:hasAATReference <http://vocab.getty.edu/aat/300002667> .
+
+
+###  https://w3id.org/ahkto/Text
+ahkto:Text rdf:type owl:Class ;
+           rdfs:subClassOf crm:E73_Information_Object ;
+           rdfs:label "Text"@en ;
+           skos:definition "This class comprises identifiable information resources whose content is primarily expressed through written language. It includes historical records, archival documents, correspondence, scholarly publications, survey reports, conservation reports, descriptive accounts, and textual interpretations relating to architectural heritage. Textual resources may record actual conditions and historical events, present research findings, describe proposed interventions, or communicate hypothetical interpretations. The class concerns linguistic information content independently of its physical or digital carrier, publication status, file format, or documentary purpose. Textual content embedded in photographs, drawings, or other resources does not necessarily require the entire resource to be classified as Text."@en .
+
+
+###  https://w3id.org/ahkto/TimberUnit
+ahkto:TimberUnit rdf:type owl:Class ;
+                 rdfs:subClassOf ahkto:DiscreteBuildingUnit ;
+                 rdfs:label "Timber Unit"@en ;
+                 skos:definition "One piece of worked timber incorporated into a construction. Joint lines and the continuity of the timber distinguish it from adjacent pieces."@en .
+
+
+###  https://w3id.org/ahkto/Transept
+ahkto:Transept rdf:type owl:Class ;
+               rdfs:subClassOf ahkto:ArchitecturalSpace ;
+               rdfs:label "Transept"@en ;
+               skos:definition "An architectural space forming a transverse arm of a cruciform church or other building. The north and south arms may be recorded individually, with their relationship to the crossing described according to the documented spatial boundaries."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300004645> .
+
+
+###  https://w3id.org/ahkto/Vault
+ahkto:Vault rdf:type owl:Class ;
+            rdfs:subClassOf ahkto:ArchitecturalElement ;
+            rdfs:label "Vault"@en ;
+            skos:definition "A curved overhead construction spanning a space and transferring its loads to supporting walls or piers. Its geometry and its constituent units can be recorded at different levels."@en ;
+            ahkto:hasAATReference <http://vocab.getty.edu/aat/300001324> .
+
+
+###  https://w3id.org/ahkto/VaultType
+ahkto:VaultType rdf:type owl:Class ;
+                rdfs:subClassOf crm:E55_Type ;
+                rdfs:label "Vault Type"@en ;
+                skos:definition "A controlled concept used to classify vaults by their geometry or structural arrangement."@en .
+
+
+###  https://w3id.org/ahkto/Video
+ahkto:Video rdf:type owl:Class ;
+            rdfs:subClassOf crm:E73_Information_Object ;
+            rdfs:label "Video"@en ;
+            skos:definition "This class comprises identifiable information resources consisting of sequences of visual images intended to represent motion or changes over time, with or without accompanying sound. It includes audiovisual documentation, historical footage, survey recordings, animations, and digital presentations related to architectural heritage. Video resources may represent existing buildings, construction or conservation activities, historical transformations, proposed designs, or hypothetical reconstructions. The class is independent of the recording device, production technique, file format, and factual status of the represented content."@en .
+
+
+###  https://w3id.org/ahkto/Voussoir
+ahkto:Voussoir rdf:type owl:Class ;
+               rdfs:subClassOf ahkto:DiscreteBuildingUnit ;
+               rdfs:label "Voussoir"@en ;
+               skos:definition "An individual wedge-shaped unit in the curved ring of an arch or vault. Its radial joints help identify it within the assembled fabric."@en ;
+               ahkto:hasAATReference <http://vocab.getty.edu/aat/300001177> .
+
+
+###  https://w3id.org/ahkto/Wall
+ahkto:Wall rdf:type owl:Class ;
+           rdfs:subClassOf ahkto:ArchitecturalElement ;
+           rdfs:label "Wall"@en ;
+           skos:definition "A substantially vertical construction that encloses or divides space. Its thickness may include several leaves, a core and finishes, each of which can be recorded separately."@en ;
+           ahkto:hasAATReference <http://vocab.getty.edu/aat/300002469> .
+
+
+###  https://w3id.org/ahkto/Window
+ahkto:Window rdf:type owl:Class ;
+             rdfs:subClassOf ahkto:ArchitecturalElement ;
+             rdfs:label "Window"@en ;
+             skos:definition "A physical architectural element fitted to an opening to admit light and, where operable, ventilation. It may comprise a frame, glazing, sashes and associated fittings, recorded as a single identifiable unit. The class denotes the constructed window element rather than the opening alone."@en ;
+             ahkto:hasAATReference <http://vocab.getty.edu/aat/300002944> .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://w3id.org/ahkto/CompositeOrder
+ahkto:CompositeOrder rdf:type owl:NamedIndividual ,
+                              ahkto:ClassicalOrder ;
+                     rdfs:label "Composite order"@en ;
+                     skos:definition "A classical-order concept used to classify elements whose capitals combine Corinthian foliage with Ionic volutes."@en ;
+                     ahkto:hasAATReference <http://vocab.getty.edu/aat/300067415> .
+
+
+###  https://w3id.org/ahkto/CorinthianOrder
+ahkto:CorinthianOrder rdf:type owl:NamedIndividual ,
+                               ahkto:ClassicalOrder ;
+                      rdfs:label "Corinthian order"@en ;
+                      skos:definition "A classical-order concept used to classify elements with bell-shaped capitals ornamented with foliage, commonly acanthus, and spiral forms."@en ;
+                      ahkto:hasAATReference <http://vocab.getty.edu/aat/300067417> .
+
+
+###  https://w3id.org/ahkto/DoricOrder
+ahkto:DoricOrder rdf:type owl:NamedIndividual ,
+                          ahkto:ClassicalOrder ;
+                 rdfs:label "Doric order"@en ;
+                 skos:definition "A classical-order concept used to classify elements with simple capitals and a triglyph-and-metope frieze; Greek Doric columns generally lack bases."@en ;
+                 ahkto:hasAATReference <http://vocab.getty.edu/aat/300067406> .
+
+
+###  https://w3id.org/ahkto/IonicOrder
+ahkto:IonicOrder rdf:type owl:NamedIndividual ,
+                          ahkto:ClassicalOrder ;
+                 rdfs:label "Ionic order"@en ;
+                 skos:definition "A classical-order concept used to classify elements with volute capitals, moulded decoration and columns supported on bases."@en ;
+                 ahkto:hasAATReference <http://vocab.getty.edu/aat/300067423> .
+
+
+###  https://w3id.org/ahkto/TuscanOrder
+ahkto:TuscanOrder rdf:type owl:NamedIndividual ,
+                           ahkto:ClassicalOrder ;
+                  rdfs:label "Tuscan order"@en ;
+                  skos:definition "A classical-order concept used to classify elements with smooth columns, torus bases, simple cushion capitals and undecorated friezes."@en ;
+                  ahkto:hasAATReference <http://vocab.getty.edu/aat/300067420> .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
