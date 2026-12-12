@@ -6,7 +6,6 @@ This directory documents the competency questions for AHKTO and the San Barnaba 
 | --- | ---: | --- | --- |
 | Ontology design (generic) | 13 | [Markdown](AHKTO_Design_CQs.md) | [CSV](AHKTO_Design_CQs.csv) |
 | KG functional validation (case-specific) | 35 | [Markdown](SanBarnaba_KG_CQs.md) | [CSV](SanBarnaba_KG_CQs.csv) |
-| Future development | 2 | [Markdown](Future_CQs.md) | [CSV](Future_CQs.csv) |
 
 The 35 case-specific CQs are organised into six dimensions: AD (8), SC (6), ST (5), MR (7), TC (6), and CI (3). The future CQs are not included in this count.
 
