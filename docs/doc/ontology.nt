@@ -7,9 +7,9 @@
 <https://w3id.org/ahkto/> <http://purl.org/dc/terms/created> "2026-11" .
 <https://w3id.org/ahkto/> <http://purl.org/dc/terms/creator> "Wanqin Liu (wanqin.liu@polimi.it)" .
 <https://w3id.org/ahkto/> <http://purl.org/dc/terms/description> "The Architectural Heritage Knowledge and Topology Ontology (AHKTO) is an OWL ontology designed for the component-oriented representation of architectural heritage across multiple levels of semantic granularity. It formalises taxonomic, mereological and topological relationships among architectural entities, supporting heritage documentation, knowledge integration, semantic interoperability and multimodal information retrieval."@en .
-<https://w3id.org/ahkto/> <http://purl.org/dc/terms/issued> "2026-12-09" .
+<https://w3id.org/ahkto/> <http://purl.org/dc/terms/issued> "2026-12-12" .
 <https://w3id.org/ahkto/> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
-<https://w3id.org/ahkto/> <http://purl.org/dc/terms/modified> "2026-12-09" .
+<https://w3id.org/ahkto/> <http://purl.org/dc/terms/modified> "2026-12-12" .
 <https://w3id.org/ahkto/> <http://purl.org/dc/terms/publisher> <https://orcid.org/0009-0002-5045-5874> .
 <https://w3id.org/ahkto/> <http://purl.org/dc/terms/title> "Architectural Heritage Knowledge and Topology Ontology (AHKTO)"@en .
 <https://w3id.org/ahkto/> <http://purl.org/ontology/bibo/doi> "https://doi.org/10.5281/zenodo.25019302" .
@@ -775,7 +775,7 @@ _:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/ahkto/ArchitecturalStyle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/ahkto/ArchitecturalStyle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
 <https://w3id.org/ahkto/ArchitecturalStyle> <http://www.w3.org/2000/01/rdf-schema#label> "Architectural Style"@en .
-<https://w3id.org/ahkto/ArchitecturalStyle> <http://www.w3.org/2004/02/skos/core#definition> "This class comprises controlled concepts used to classify buildings, architectural elements, architectural stratigraphic units, constructional layers and discrete building units according to characteristic formal, compositional and decorative features associated with recognised architectural styles or historical traditions. Stylistic categories may be identified through architectural design, proportions, ornamentation and other morphological characteristics. An entity may be associated with multiple architectural styles where construction, modification or restoration reflects different stylistic influences."@en .
+<https://w3id.org/ahkto/ArchitecturalStyle> <http://www.w3.org/2004/02/skos/core#definition> "This class comprises controlled concepts used to classify buildings and architectural elements according to characteristic formal, compositional and decorative features associated with recognised architectural styles or historical traditions. Stylistic categories may be identified through architectural design, proportions, ornamentation and other morphological characteristics. An entity may be associated with multiple architectural styles where construction, modification or restoration reflects different stylistic influences."@en .
 # 
 # https://w3id.org/ahkto/Architrave
 <https://w3id.org/ahkto/Architrave> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -835,7 +835,7 @@ _:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://w3id.org/ahkto/ClassicalOrder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/ahkto/ClassicalOrder> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.cidoc-crm.org/cidoc-crm/E55_Type> .
 <https://w3id.org/ahkto/ClassicalOrder> <http://www.w3.org/2000/01/rdf-schema#label> "Classical Order"@en .
-<https://w3id.org/ahkto/ClassicalOrder> <http://www.w3.org/2004/02/skos/core#definition> "This class comprises controlled concepts representing classical architectural orders used to classify architectural elements according to their formal and stylistic characteristics. The five orders considered are Doric, Ionic, Corinthian, Tuscan, and Composite. These concepts are identified using Getty Art & Architecture Thesaurus (AAT) URIs."@en .
+<https://w3id.org/ahkto/ClassicalOrder> <http://www.w3.org/2004/02/skos/core#definition> "This class comprises controlled concepts representing classical architectural orders used to classify architectural elements according to their formal and stylistic characteristics. Five named individuals are predefined in AHKTO: Doric, Ionic, Corinthian, Tuscan, and Composite orders. Each individual is associated with a corresponding Getty Art & Architecture Thesaurus (AAT) concept as a terminological reference."@en .
 <https://w3id.org/ahkto/ClassicalOrder> <https://w3id.org/ahkto/hasAATReference> <http://vocab.getty.edu/aat/300404750> .
 # 
 # https://w3id.org/ahkto/Column
