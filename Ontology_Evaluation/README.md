@@ -31,7 +31,8 @@ No logical inconsistencies or unsatisfiable named classes were identified, confi
 
 A qualitative evaluation of AHKTO was conducted using a locally deployed version of the OntOlogy Pitfall Scanner (OOPS!) [2].
 
-No critical pitfalls were identified across the 33 automated checks. Several warn-ings originated exclusively from the imported CIDOC CRM ontology. The remain-ing findings concerned disjointness axioms and naming conventions.
+No critical pitfalls were identified across the 33 automated checks. Several warnings originated exclusively from the imported CIDOC CRM ontology. The remaining findings concerned disjointness axioms and naming conventions. 
+The complete OOPS! assessment report, machine-readable results, and associated evaluation files are available in the [Pitfall Assessment](./Pitfall_Assessment/) directory.
 
 ## 4. Schema-level Competency Question Coverage
 
