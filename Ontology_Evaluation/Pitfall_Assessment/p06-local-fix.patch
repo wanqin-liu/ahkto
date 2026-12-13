@@ -1,0 +1,37 @@
+diff --git a/src/main/java/es/upm/fi/oeg/oops/checkers/P06.java b/src/main/java/es/upm/fi/oeg/oops/checkers/P06.java
+index d9ea3fd..a96913d 100644
+--- a/src/main/java/es/upm/fi/oeg/oops/checkers/P06.java
++++ b/src/main/java/es/upm/fi/oeg/oops/checkers/P06.java
+@@ -65,12 +65,7 @@ public class P06 implements Checker {
+         for (int i = 0; i < classes.size(); i++) {
+             OntClass ontoClass = classes.get(i);
+             if (ontoClass.hasURI("http://www.w3.org/2002/07/owl#Thing")) {
+-                // TODO FIXME Too many i++ around here; looks fishy
+-                if (classes.size() > i++) {
+-                    ontoClass = classes.get(i++);
+-                } else {
+-                    break;
+-                }
++                continue;
+             }
+ 
+             final List<OntClass> superClasses = new ArrayList<>();
+@@ -81,7 +76,8 @@ public class P06 implements Checker {
+             }
+ 
+             // System.out.println("Para la clase: " + ontoClass.getLocalName());
+-            for (final OntClass currentClass : superClasses) {
++            for (int ancestorIndex = 0; ancestorIndex < superClasses.size(); ancestorIndex++) {
++                final OntClass currentClass = superClasses.get(ancestorIndex);
+                 // por cada una de las clases de la lista miro sus subclases
+                 ExtIterIterable<OntClass> superClasses2 = null;
+                 while (true) {
+@@ -99,7 +95,7 @@ public class P06 implements Checker {
+ 
+                 for (final OntClass classToAdd : superClasses2) {
+                     if (!superClasses.contains(classToAdd) && classToAdd.isURIResource()) {
+-                        superClasses.add(classToAdd); // TODO FIXME This will cause `java.util.ConcurrentModificationException`
++                        superClasses.add(classToAdd);
+                     }
+                 }
+ 
